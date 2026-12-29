@@ -68,7 +68,7 @@ The code here compiles with **zero compiler warnings** and is close to clean
 under Checkstyle. The violations that remain are **deliberate**, and every one
 of them is explained in a comment in the file that causes it.
 
-They fall into three groups:
+They fall into four groups:
 
 - files where the flagged thing *is* the lesson — `operators/OperatorPrecedence`
   is reported for magic numbers because `2 + 3 * 4` is the example, not a
@@ -76,7 +76,9 @@ They fall into three groups:
 - files that demonstrate a bad practice on purpose, such as
   `exceptions/DontDoThis` and `innerClasses/ShadowingDemo`;
 - two methods in `innerClasses` that are "too long" because they contain class
-  definitions, which is the point of a local class.
+  definitions, which is the point of a local class;
+- four `main` methods with more than 20 statements, because a demonstration
+  runs its steps in order.
 
 A static analysis report is advice from a tool that cannot read your mind. Learn
 to read it, act on almost all of it, and be able to say out loud why you are

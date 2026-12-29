@@ -24,6 +24,9 @@ public final class LetterCount {
      *
      * @param args command line arguments (unused)
      */
+    // Checkstyle reports that this method has more than 20 statements. It is
+    // the main method of a demonstration, which runs its steps in order, so
+    // the violation stands deliberately. The Style Guide exempts main.
     public static void main(final String[] args) {
 
         final int[] upper = new int[NUMBER_OF_CHARACTERS];

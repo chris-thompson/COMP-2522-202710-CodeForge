@@ -347,8 +347,11 @@
              'L' and not 'l'. -->
         <module name="UpperEll"/>
 
-        <!-- Restricts the number of executable statements to a specified limit: 30 -->
-        <module name="ExecutableStatementCount"/>
+        <!-- Restricts a method, constructor, initializer or lambda expression to 20
+             executable statements, the limit in the COMP 2522 Style Guide. -->
+        <module name="ExecutableStatementCount">
+            <property name="max" value="20"/>
+        </module>
 
         <!-- Checks that for loop control variables are not modified inside the for block. -->
         <module name="ModifiedControlVariable"/>
