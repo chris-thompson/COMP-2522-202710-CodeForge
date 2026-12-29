@@ -5,7 +5,7 @@ package ca.bcit.comp2522.staticModifier;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Slogan {
     private static int count = 0;
@@ -41,13 +41,12 @@ public final class Slogan {
     }
 
     /**
-     * Returns a description of this that.
+     * Returns a description of this Slogan.
      *
      * This implementation reports the values of the fields declared in
-     * that. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Slogan.
      *
-     * @return this that as a String
+     * @return this Slogan as a String
      */
     @Override
     public String toString() {
@@ -59,15 +58,13 @@ public final class Slogan {
     }
 
     /**
-     * Compares this that with another object for equality.
+     * Compares this Slogan with another object for equality.
      *
-     * This implementation compares the fields declared in that and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * This implementation compares the fields declared in Slogan and requires
+     * that the two objects have exactly the same runtime class.
      *
-     * @param object the object to compare with this that
-     * @return true if object is equal to this that
+     * @param object the object to compare with this Slogan
+     * @return true if object is equal to this Slogan
      */
     @Override
     public boolean equals(final Object object) {
@@ -90,13 +87,13 @@ public final class Slogan {
     }
 
     /**
-     * Returns a hash code for this that.
+     * Returns a hash code for this Slogan.
      *
      * This implementation is built from exactly the fields equals compares,
      * which is what keeps the two consistent. Override this whenever you
      * override equals.
      *
-     * @return a hash code for this that
+     * @return a hash code for this Slogan
      */
     @Override
     public int hashCode() {

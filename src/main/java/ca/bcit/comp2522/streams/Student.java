@@ -8,7 +8,7 @@ import java.util.Objects;
  * A simple student.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Student {
 
@@ -82,6 +82,7 @@ public final class Student {
     /**
      * Returns true if the argument is equal to this Student, else false.
      * @param o an Object
+     * @return true if equal, else false
      */
     @Override
     public boolean equals(final Object o) {
@@ -114,8 +115,7 @@ public final class Student {
      * Returns a description of this Student.
      *
      * This implementation reports the values of the fields declared in
-     * Student. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Student.
      *
      * @return this Student as a String
      */

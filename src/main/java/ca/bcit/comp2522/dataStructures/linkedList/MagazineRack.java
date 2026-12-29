@@ -4,7 +4,7 @@ package ca.bcit.comp2522.dataStructures.linkedList;
  * Driver to exercise the MagazineList collection.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class MagazineRack {
 

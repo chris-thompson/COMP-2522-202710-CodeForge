@@ -5,7 +5,7 @@ package ca.bcit.comp2522.enums;
  * Enumeration type representing some flavours of ice cream.
  * <p>
  * Sometimes we include an enum inside the file that contains the class that uses it.
- * Other times we  * put the enum in its own file. It depends on how big the enum is
+ * Other times we put the enum in its own file. It depends on how big the enum is
  * and how many classes use it.
  */
 enum Flavour {
@@ -24,7 +24,7 @@ enum Flavour {
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class IceCream {
 

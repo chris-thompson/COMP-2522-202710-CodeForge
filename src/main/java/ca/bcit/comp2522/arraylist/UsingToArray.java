@@ -9,7 +9,7 @@ import java.util.List;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class UsingToArray {
 
@@ -25,7 +25,7 @@ public final class UsingToArray {
         links.addLast("red"); // add as last item
         links.add("pink"); // add to the end
         final int index = 3;
-        links.add(index, "green"); // add at 3rd index
+        links.add(index, "green"); // add at index 3, i.e., the fourth place
         links.addFirst("cyan"); // add as first item
 
         colours = links.toArray(new String[0]);

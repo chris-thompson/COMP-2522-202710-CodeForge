@@ -4,7 +4,7 @@ package ca.bcit.comp2522.dataStructures.linkedList;
  * ListNode.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class ListNode {
 
@@ -63,7 +63,7 @@ class ListNode {
  * AnotherLinkedList.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class AnotherLinkedList {
 

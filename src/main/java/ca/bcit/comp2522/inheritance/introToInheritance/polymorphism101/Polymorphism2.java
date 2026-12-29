@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.introToInheritance.polymorphism101;
  * Polymorphism demo.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Polymorphism2 {
 
@@ -54,7 +54,7 @@ class C {
 class D extends C {
     @Override
     void foo() {
-        System.out.println("D food()");
+        System.out.println("D foo()");
     }
 
     @Override

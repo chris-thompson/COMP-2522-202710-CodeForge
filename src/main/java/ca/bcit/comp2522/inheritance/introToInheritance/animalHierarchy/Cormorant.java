@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.introToInheritance.animalHierarchy;
  * Cormorant.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Cormorant extends Bird implements Terrestrial, Aquatic, Aerial {
 
@@ -39,7 +39,7 @@ public class Cormorant extends Bird implements Terrestrial, Aquatic, Aerial {
      */
     @Override
     public void run() {
-        System.out.println("Watch me run with my winds wide open for balance");
+        System.out.println("Watch me run with my wings wide open for balance");
 
     }
 

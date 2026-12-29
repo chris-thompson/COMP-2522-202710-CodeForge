@@ -4,7 +4,7 @@ package ca.bcit.comp2522.interfaces.coins;
  * Demonstrate how to use the Lockable interface.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class CoinDriver {
 

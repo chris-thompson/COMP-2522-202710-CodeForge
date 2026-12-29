@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.introToInheritance.firm;
  * Salesperson.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Salesperson implements Comparable<Salesperson> {
 
@@ -55,7 +55,7 @@ public class Salesperson implements Comparable<Salesperson> {
 
     /**
      * Compares this Salesperson to the Salesperson passed as a parameter. The
-     * salesperson who sells more comes first.
+     * salesperson who sells less comes first.
      *
      * @param other Salesperson
      * @return 0 if the sales are the same, a negative number if this salesperson
@@ -155,7 +155,6 @@ public class Salesperson implements Comparable<Salesperson> {
         sb.append("firstName='").append(getFirstName()).append('\'');
         sb.append(", lastName='").append(getLastName()).append('\'');
         sb.append(", totalSales=").append(getSales());
-        sb.append(", sales=").append(getSales());
         sb.append('}');
         return sb.toString();
     }

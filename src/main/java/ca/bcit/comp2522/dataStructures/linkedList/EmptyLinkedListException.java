@@ -5,10 +5,10 @@ package ca.bcit.comp2522.dataStructures.linkedList;
  * RuntimeException).
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class EmptyLinkedListException extends RuntimeException {
-    /** Version marker for serialization; Exception is Serializable, so this is required. */
+    /** Version marker for serialization. Every exception is Serializable, so we declare one. */
     private static final long serialVersionUID = 1L;
 
     /**

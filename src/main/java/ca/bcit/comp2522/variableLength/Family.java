@@ -7,7 +7,7 @@ import java.util.Arrays;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Family {
     /**
@@ -17,7 +17,7 @@ public final class Family {
 
     /**
      * Constructs a Family object by storing the (possibly multiple)
-     * names that are passed as passByValue.
+     * names that are passed as arguments. Java puts them in an array.
      *
      * @param names a variable number of Strings
      */
@@ -29,8 +29,7 @@ public final class Family {
      * Returns a description of this Family.
      *
      * This implementation reports the values of the fields declared in
-     * Family. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Family.
      *
      * @return this Family as a String
      */

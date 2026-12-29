@@ -22,7 +22,7 @@ package ca.bcit.comp2522.operators;
  * evaluates to, "2" is not a magic number, it is the example.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class IncrementDecrement {
 
@@ -60,7 +60,7 @@ public final class IncrementDecrement {
         // This is the reason this file exists. Applying ++ twice to the same
         // variable inside one expression is legal Java, and the language does
         // define what it means, but no reader can work it out at a glance and
-        // in most other languages it is genuinely undefined. Never write it.
+        // in C and C++ similar expressions are undefined. Never write it.
         // If you want to add two to a variable, write count += 2.
         int confusing = 5;
         confusing = confusing++ + ++confusing;

@@ -7,7 +7,7 @@ import java.io.Serializable;
  * A simple Person.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Person implements Serializable {
 
@@ -30,8 +30,7 @@ public final class Person implements Serializable {
      * Returns a description of this Person.
      *
      * This implementation reports the values of the fields declared in
-     * Person. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Person.
      *
      * @return this Person as a String
      */

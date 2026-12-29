@@ -4,7 +4,7 @@ package ca.bcit.comp2522.generics;
  * Box.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  * @param <T> the type of the object being boxed
  */
 public class Box<T> {

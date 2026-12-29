@@ -1,13 +1,15 @@
 package ca.bcit.comp2522.maps.emailinfo;
 
 import java.util.HashMap;
+import java.util.Map;
+import java.util.TreeMap;
 import java.util.TreeSet;
 
 /**
  * EmailInfo.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class EmailInfo {
     private final HashMap<String, String> addressBook;
@@ -48,7 +50,7 @@ public class EmailInfo {
     }
 
     /**
-     * Adds a friends to the address book.
+     * Adds a friend to the address book.
      *
      * @param friend the friend's name as a String
      * @param email  the friend's email address as a String
@@ -121,12 +123,13 @@ public class EmailInfo {
     }
 
     /**
-     * List all friends and their addresses, sorted by friend name.
+     * Lists all friends and their addresses, sorted by friend name. A TreeMap
+     * keeps its keys in order, so we do not need a separate set of names.
      */
     public void listSorted2() {
-        TreeSet<String> friendsSorted = new TreeSet<>(addressBook.keySet());
-        for (String friend : friendsSorted) {
-            System.out.println(friend + " " + addressBook.get(friend));
+        TreeMap<String, String> friendsSorted = new TreeMap<>(addressBook);
+        for (Map.Entry<String, String> entry : friendsSorted.entrySet()) {
+            System.out.println(entry.getKey() + " " + entry.getValue());
         }
     }
 }

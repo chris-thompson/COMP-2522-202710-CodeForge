@@ -23,7 +23,7 @@ package ca.bcit.comp2522.operators;
  * evaluates to, "2" is not a magic number, it is the example.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class LogicalOperators {
 

@@ -7,7 +7,7 @@ import java.util.Objects;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Student {
 
@@ -19,7 +19,7 @@ public final class Student {
     /**
      * Constructs a Student object that contains the specified values.
      *
-     * @param firstName a String representing the first.name
+     * @param firstName a String representing the first name
      * @param lastName a String representing the last name
      * @param homeAddress an Address object containing the home address
      * @param schoolAddress an Address object containing the school address
@@ -70,8 +70,7 @@ public final class Student {
      * Returns a description of this Student.
      *
      * This implementation reports the values of the fields declared in
-     * Student. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Student.
      *
      * @return this Student as a String
      */
@@ -141,7 +140,7 @@ public final class Student {
         final int helpfulPrime = 31;
         if (getLastName() != null) {
             result = helpfulPrime * result + getLastName().hashCode();
-        }  else {
+        } else {
             result = helpfulPrime * result;
         }
         if (getHomeAddress() != null) {

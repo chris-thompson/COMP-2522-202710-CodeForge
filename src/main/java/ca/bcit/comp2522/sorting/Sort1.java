@@ -8,7 +8,7 @@ import java.util.List;
  * Sort1 uses the sort method in Collections.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Sort1 {
     private static final String[] SUITS = {"Hearts", "Diamonds", "Clubs", "Spades" };

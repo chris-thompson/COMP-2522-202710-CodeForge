@@ -4,7 +4,7 @@ package ca.bcit.comp2522.generics;
  * A simple generic Stack parameterized over E.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  * @param <E> the data type being stacked
  * */
 public class GenericStack<E> {

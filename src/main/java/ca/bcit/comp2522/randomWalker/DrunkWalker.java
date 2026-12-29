@@ -6,7 +6,7 @@ import java.util.Scanner;
  * DrunkWalker.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class DrunkWalker {
 
@@ -32,7 +32,7 @@ public final class DrunkWalker {
         for (int i = 0; i < drunks; i++) {
             RandomWalker drunk = new RandomWalker(steps, boundary);
             drunk.walk();
-            if (!drunk.inBounds() && drunk.moreSteps()) {
+            if (!drunk.inBounds()) {
                 fallenDrunks++;
             }
         }

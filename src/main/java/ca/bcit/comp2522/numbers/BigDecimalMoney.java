@@ -25,7 +25,7 @@ import java.text.DecimalFormat;
  * already in the double. new BigDecimal("0.1") does not.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class BigDecimalMoney {
 

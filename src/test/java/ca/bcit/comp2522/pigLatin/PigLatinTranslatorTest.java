@@ -14,7 +14,7 @@ import org.junit.jupiter.api.Test;
  * three branches means at least three tests.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class PigLatinTranslatorTest {
 

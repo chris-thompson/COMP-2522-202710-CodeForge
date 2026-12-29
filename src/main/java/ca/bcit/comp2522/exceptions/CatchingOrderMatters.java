@@ -4,7 +4,7 @@ package ca.bcit.comp2522.exceptions;
  * A custom checked Exception.
  */
 class Annoyance extends Exception {
-    /** Version marker for serialization; Exception is Serializable, so this is required. */
+    /** Version marker for serialization. Every exception is Serializable, so we declare one. */
     private static final long serialVersionUID = 1L;
 
 }
@@ -13,7 +13,7 @@ class Annoyance extends Exception {
  * A custom checked Exception that is a subclass of Annoyance.
  */
 class Sneeze extends Annoyance {
-    /** Version marker for serialization; Exception is Serializable, so this is required. */
+    /** Version marker for serialization. Every exception is Serializable, so we declare one. */
     private static final long serialVersionUID = 1L;
 
 }
@@ -22,7 +22,7 @@ class Sneeze extends Annoyance {
  * What is happening here? Trace it before you run it.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class CatchingOrderMatters {
 

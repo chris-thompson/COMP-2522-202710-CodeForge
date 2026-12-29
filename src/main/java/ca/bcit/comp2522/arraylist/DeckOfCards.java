@@ -8,7 +8,7 @@ import java.util.List;
  * Card.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class Card {
 
@@ -111,7 +111,7 @@ class Card {
  * Deck of cards.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class DeckOfCards {
 

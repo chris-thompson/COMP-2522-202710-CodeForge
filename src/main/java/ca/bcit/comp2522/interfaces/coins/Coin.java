@@ -7,7 +7,7 @@ import java.util.Random;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Coin implements Lockable {
 
@@ -52,7 +52,7 @@ public final class Coin implements Lockable {
         if (!locked) {
             face = RANDOM.nextBoolean();
         } else {
-            System.out.println("Cannot flip, key is locked");
+            System.out.println("Cannot flip, the coin is locked");
         }
     }
 
@@ -90,9 +90,7 @@ public final class Coin implements Lockable {
      * Compares this Coin with another object for equality.
      *
      * This implementation compares the fields declared in Coin and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * that the two objects have exactly the same runtime class.
      *
      * @param object the object to compare with this Coin
      * @return true if object is equal to this Coin
@@ -151,8 +149,7 @@ public final class Coin implements Lockable {
      * Returns a description of this Coin.
      *
      * This implementation reports the values of the fields declared in
-     * Coin. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Coin.
      *
      * @return this Coin as a String
      */

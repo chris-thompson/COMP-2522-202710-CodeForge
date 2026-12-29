@@ -6,7 +6,7 @@ import java.util.Scanner;
  * WalkerDemo.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class WalkerDemo {
 
@@ -67,8 +67,8 @@ public final class WalkerDemo {
         walk(testWalker, DEMO_STEPS);
         walk(userWalker, DEMO_STEPS);
 
-        // This one walks until it hits its boundary rather than a fixed number
-        // of steps, so the number of lines it prints is different every run.
+        // This one walks until it passes its boundary or runs out of steps, so
+        // the number of steps that it takes is different every run.
         final int moreSteps = 200;
         final int anotherBoundary = 10;
         final RandomWalker anotherWalker =

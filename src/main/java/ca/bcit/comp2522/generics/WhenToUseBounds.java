@@ -37,7 +37,7 @@ class AnimalBox<T extends Animal> {
  * implements a certain interface or extends a specific class.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class WhenToUseBounds {
 

@@ -10,14 +10,14 @@ package ca.bcit.comp2522.printingAndConcatenation;
  *
  * The ones you will actually use:
  *
- *   \\n   newline
- *   \\t   tab
- *   \\"   double quote
- *   \\\\   a single backslash
+ *   \n   newline
+ *   \t   tab
+ *   \"   double quote
+ *   \\   a single backslash
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class EscapeSequences {
 
@@ -45,8 +45,10 @@ public final class EscapeSequences {
 
         // A text block starts and ends with three double quotes. Inside one,
         // newlines are real newlines and a double quote needs no escaping, so
-        // most of the backslashes above simply disappear. The closing """ also
-        // sets the left margin: everything is indented relative to it.
+        // most of the backslashes above simply disappear. The line with the
+        // least indentation sets the left margin, and Java removes that much
+        // from every line. If you put the closing """ on a line of its own, it
+        // counts too, and the text then ends with a newline.
         System.out.println("""
                 Roses are red,
                 \tViolets are blue,

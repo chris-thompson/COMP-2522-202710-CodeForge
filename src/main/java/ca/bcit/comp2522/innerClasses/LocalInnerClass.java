@@ -11,7 +11,7 @@ interface Counter {
  * Demonstrates the use of a local inner class.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class LocalInnerClass {
 

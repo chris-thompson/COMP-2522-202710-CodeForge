@@ -7,7 +7,7 @@ import java.util.Comparator;
  * TimeComparator compares two Time objects.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class TimeComparator implements Comparator<Time> {
 
@@ -18,12 +18,11 @@ public class TimeComparator implements Comparator<Time> {
     private static final Time EVENING = new Time(18, 50, 22);
 
     /**
-     * Compares the two Time arguments.
+     * Compares the two Time arguments. The later time comes first.
      * @param first a Time
      * @param second a Time
-     * @return an int where 0 means they are the same
-     *                      - means first > second
-     *                      + means first < second
+     * @return 0 if they are the same, a negative number if first is later than
+     *         second, and a positive number if first is earlier than second
      */
     @Override
     public int compare(final Time first, final Time second) {

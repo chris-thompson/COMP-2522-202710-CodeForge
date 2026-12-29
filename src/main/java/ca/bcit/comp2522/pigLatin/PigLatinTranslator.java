@@ -11,7 +11,7 @@ import java.util.Scanner;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class PigLatinTranslator {
 
@@ -38,8 +38,8 @@ public final class PigLatinTranslator {
 
     /**
      * Translates one word into Pig Latin. If the word begins with a vowel, the
-     * suffix "yay" is appended to the word. Otherwise, the last letter or two
-     * are moved to the end of the word, and "ay" is appended
+     * suffix "yay" is appended to the word. Otherwise, the first letter or
+     * two are moved to the end of the word, and "ay" is appended.
      *
      * @param word a String
      * @return result the word translated to Pig Latin as a String

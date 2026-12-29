@@ -6,7 +6,7 @@ package ca.bcit.comp2522.innerClasses;
  * the constructor. Run it and read the NullPointerException.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class ChickenEggYolkless {
     private int number;

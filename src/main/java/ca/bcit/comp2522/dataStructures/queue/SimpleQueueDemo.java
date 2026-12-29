@@ -6,7 +6,7 @@ import ca.bcit.comp2522.dataStructures.linkedList.EmptyLinkedListException;
  * Demonstrates how to use a queue.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class SimpleQueueDemo {
 

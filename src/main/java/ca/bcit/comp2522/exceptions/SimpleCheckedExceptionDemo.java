@@ -4,7 +4,7 @@ package ca.bcit.comp2522.exceptions;
  * Custom exception.
  */
 class AnotherException extends Exception {
-    /** Version marker for serialization; Exception is Serializable, so this is required. */
+    /** Version marker for serialization. Every exception is Serializable, so we declare one. */
     private static final long serialVersionUID = 1L;
 
     AnotherException(final String msg) {
@@ -16,7 +16,7 @@ class AnotherException extends Exception {
  * What is happening here? Trace it before you run it.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class SimpleCheckedExceptionDemo {
     private SimpleCheckedExceptionDemo() {

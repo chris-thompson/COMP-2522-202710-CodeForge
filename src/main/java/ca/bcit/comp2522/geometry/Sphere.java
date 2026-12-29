@@ -6,7 +6,7 @@ import java.util.Objects;
  * Sphere.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Sphere {
     private double radius;
@@ -119,16 +119,15 @@ public final class Sphere {
      */
     public double getVolume() {
         final int cubed = 3;
-        final double divisor = 4.0 / 3.0;
-        return divisor * Math.PI * Math.pow(radius, cubed);
+        final double fourThirds = 4.0 / 3.0;
+        return fourThirds * Math.PI * Math.pow(radius, cubed);
     }
 
     /**
      * Returns a description of this Sphere.
      *
      * This implementation reports the values of the fields declared in
-     * Sphere. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Sphere.
      *
      * @return this Sphere as a String
      */

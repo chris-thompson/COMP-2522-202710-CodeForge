@@ -8,7 +8,7 @@ import java.util.Collections;
  * Adding numbers.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class TotalNumbers {
     /** A deliberately mixed array: some Integers, some Doubles. */

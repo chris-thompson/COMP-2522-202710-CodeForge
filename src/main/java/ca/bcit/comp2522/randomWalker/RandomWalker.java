@@ -6,7 +6,7 @@ import java.util.Random;
  * RandomWalker.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class RandomWalker {
 
@@ -132,8 +132,7 @@ public final class RandomWalker {
      * Returns a description of this RandomWalker.
      *
      * This implementation reports the values of the fields declared in
-     * RandomWalker. A subclass that adds fields of its own should override this
-     * method and include them.
+     * RandomWalker.
      *
      * @return this RandomWalker as a String
      */
@@ -155,9 +154,7 @@ public final class RandomWalker {
      * Compares this RandomWalker with another object for equality.
      *
      * This implementation compares the fields declared in RandomWalker and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * that the two objects have exactly the same runtime class.
      *
      * @param object the object to compare with this RandomWalker
      * @return true if object is equal to this RandomWalker

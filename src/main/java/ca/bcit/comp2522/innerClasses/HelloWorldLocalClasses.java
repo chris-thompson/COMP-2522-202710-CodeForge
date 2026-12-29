@@ -4,7 +4,7 @@ package ca.bcit.comp2522.innerClasses;
  * Let's see how to create and use local classes.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class HelloWorldLocalClasses {
 

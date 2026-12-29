@@ -32,7 +32,7 @@ import org.junit.jupiter.api.Test;
  *      that promise is part of the contract and must be tested. See MatrixTest.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class NameTest {
 
@@ -65,6 +65,18 @@ class NameTest {
         void setFirstReplacesTheFirstName() {
             name.setFirst("Augusta");
             assertEquals("Augusta", name.getFirst());
+        }
+
+        @Test
+        void setMiddleIgnoresNullAsDocumented() {
+            name.setMiddle(null);
+            assertEquals("Byron", name.getMiddle());
+        }
+
+        @Test
+        void setLastIgnoresNullAsDocumented() {
+            name.setLast(null);
+            assertEquals("Lovelace", name.getLast());
         }
     }
 

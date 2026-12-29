@@ -1,12 +1,14 @@
 package ca.bcit.comp2522.interfaces;
 
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 
 /**
- * SortingTime uses a Comparator (neato!).
+ * SortingTime uses a Comparator (neato!) to put the latest time first.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class SortingTime {
 
@@ -27,8 +29,8 @@ public class SortingTime {
      * override this method and pass a different Comparator.
      */
     public void printElements() {
-        final java.util.List<Time> list = new ArrayList<>();
-        java.util.Collections.addAll(list, SAMPLE_TIMES);
+        final List<Time> list = new ArrayList<>();
+        Collections.addAll(list, SAMPLE_TIMES);
 
         System.out.println("Unsorted array elements");
         System.out.println(list);

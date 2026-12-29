@@ -4,9 +4,8 @@ package ca.bcit.comp2522.inheritance.introToInheritance.messages;
  * Stores information about a post in a social network news feed.
  * The main part of the post consists of a (possibly multi-line)
  * text message. Other data, such as author and time, are also stored.
- * =
- * @author BCIT Based on code by the authors of BlueJ
- * @version 2026
+ * @author BCIT, based on code by the authors of BlueJ
+ * @version 2027
  */
 public class MessagePost extends Post {
     private final String message;
@@ -29,5 +28,14 @@ public class MessagePost extends Post {
      */
     public String getText() {
         return message;
+    }
+
+    /**
+     * Displays the details of this post, and then its text.
+     */
+    @Override
+    public void display() {
+        super.display();
+        System.out.println("   " + message);
     }
 }

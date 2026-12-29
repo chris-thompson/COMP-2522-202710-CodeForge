@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.introToInheritance.animalHierarchy;
  * Bird.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public abstract class Bird extends Animal {
 

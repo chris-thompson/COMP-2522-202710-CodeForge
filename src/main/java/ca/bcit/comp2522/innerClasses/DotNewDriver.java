@@ -12,11 +12,11 @@ package ca.bcit.comp2522.innerClasses;
  * not static belongs to an *instance* of its outer class, not to the class
  * itself. So you cannot write "new DotNew.Inner()" — there is no outer object
  * for it to belong to. You must first have a DotNew object, and then ask that
- * particular object for an Inner. That is what "dn.new Inner()" means: the
- * unusual-looking "dn.new" is you naming which DotNew the new Inner belongs to.
+ * particular object for an Inner. That is what "outer.new Inner()" means: the
+ * unusual-looking "outer.new" is you naming which DotNew the new Inner belongs to.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class DotNewDriver {
 

@@ -5,7 +5,7 @@ package ca.bcit.comp2522.exceptions;
  * exception, and it keeps the failure that caused it.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class BadRecordException extends Exception {
     private static final long serialVersionUID = 1L;

@@ -20,7 +20,7 @@ package ca.bcit.comp2522.operators;
  *
  * When two operators have the SAME precedence, associativity decides. Almost
  * everything in Java is left-associative, meaning it is applied left to right.
- * Assignment is the exception: it is right-associative.
+ * Assignment is the main exception: it is right-associative.
  *
  * You are not expected to memorise this table. You are expected to know that
  * it exists, and to reach for parentheses whenever the answer is not obvious
@@ -37,7 +37,7 @@ package ca.bcit.comp2522.operators;
  * clearest demonstration of right-associativity available.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class OperatorPrecedence {
 

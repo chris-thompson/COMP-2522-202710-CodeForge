@@ -6,7 +6,7 @@ package ca.bcit.comp2522.inheritance.introToInheritance.thoughts;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Advice extends Thought {
 

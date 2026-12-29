@@ -6,7 +6,7 @@ import java.util.Objects;
  * Name represents a three-part Name.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Name {
 
@@ -70,7 +70,7 @@ public final class Name {
     }
 
     /**
-     * Sets the first name.
+     * Sets the first name. Ignores null and blank names.
      *
      * @param first the name to set
      */
@@ -91,12 +91,12 @@ public final class Name {
     }
 
     /**
-     * Sets the middle name.
+     * Sets the middle name. Ignores null and blank names.
      *
      * @param middle the middle to set
      */
     public void setMiddle(final String middle) {
-        if (!middle.trim().isEmpty()) {
+        if (middle != null && !middle.trim().isEmpty()) {
             this.middle = middle.trim().substring(0, 1).toUpperCase()
                     + middle.trim().substring(1).toLowerCase();
         }
@@ -112,12 +112,12 @@ public final class Name {
     }
 
     /**
-     * Sets the last name.
+     * Sets the last name. Ignores null and blank names.
      *
      * @param last the last to set
      */
     public void setLast(final String last) {
-        if (!last.trim().isEmpty()) {
+        if (last != null && !last.trim().isEmpty()) {
             this.last = last.trim().substring(0, 1).toUpperCase()
                     + last.trim().substring(1).toLowerCase();
         }
@@ -144,12 +144,12 @@ public final class Name {
     }
 
     /**
-     * Returns the specified character in this Name.  If the
-     * index exceeds the length of the String, '@' is
-     * returned instead.  Index must be in the range [0, length() - 1].
+     * Returns the specified character in this Name. The first character is
+     * at index 0. If the index is getLength() or more, '@' is returned
+     * instead. The index must not be negative.
      *
      * @param index the nth character to acquire as an int
-     * @return index character, or @ if index > length
+     * @return the character at that index, or '@' if there is none
      */
     public char getCharacter(final int index) {
         if (index >= getLength()) {
@@ -183,8 +183,7 @@ public final class Name {
      * Returns a description of this Name.
      *
      * This implementation reports the values of the fields declared in
-     * Name. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Name.
      *
      * @return this Name as a String
      */

@@ -1,12 +1,14 @@
 package ca.bcit.comp2522.sorting;
 
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 
 /**
  * Sort2 uses a Comparator (neato!).
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Sort2 {
 
@@ -25,8 +27,8 @@ public class Sort2 {
      * different order should override this method and supply its own.
      */
     public void printElements() {
-        final java.util.List<SimpleTime> list = new ArrayList<>();
-        java.util.Collections.addAll(list, SAMPLE_TIMES);
+        final List<SimpleTime> list = new ArrayList<>();
+        Collections.addAll(list, SAMPLE_TIMES);
 
         System.out.printf("Unsorted array elements:%n%s%n", list);
         list.sort(new TimeComparator());

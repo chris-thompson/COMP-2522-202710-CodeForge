@@ -24,7 +24,7 @@ import javafx.stage.Stage;
  * principle, and it is worth recognising by sight long before then.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class TaskBoardApp extends Application {
 

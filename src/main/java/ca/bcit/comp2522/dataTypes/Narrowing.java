@@ -6,6 +6,7 @@ package ca.bcit.comp2522.dataTypes;
  * NARROWING moves to a type that may not be able to hold the value:
  *
  *     double -&gt; float -&gt; long -&gt; int -&gt; short -&gt; byte
+ *                                      int -&gt; char
  *
  * Java will not do this for you. You must write a CAST — the target type in
  * parentheses — to say, in effect, "I know this may lose data and I am doing
@@ -18,15 +19,18 @@ package ca.bcit.comp2522.dataTypes;
  *   TRUNCATES towards zero; it does not round. Use Math.round if you want
  *   rounding.
  *
- *   MAGNITUDE, when the value simply does not fit. The high bits are thrown
- *   away and whatever is left is reinterpreted, which can change the sign and
- *   produce a number with no relationship to the original.
+ *   MAGNITUDE, when the value simply does not fit. From one integer type to a
+ *   smaller one, the high bits are thrown away and whatever is left is
+ *   reinterpreted, which can change the sign and produce a number with no
+ *   relationship to the original. A double or a float that is too large for an
+ *   int or a long behaves differently: the result is the largest (or smallest)
+ *   int or long there is.
  *
  * See Widening for the conversions Java performs automatically, and Overflow
  * for what happens when arithmetic runs off the end of a type.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Narrowing {
 
@@ -63,11 +67,17 @@ public final class Narrowing {
         final int tooBig = 300;
         System.out.println("(byte) 300       = " + (byte) tooBig);
 
-        // The same thing, far enough out to change the sign.
+        // The same thing again. This time the bits that remain mean a
+        // negative number, so even the sign is wrong.
         final int wayTooBig = 200;
         System.out.println("(byte) 200       = " + (byte) wayTooBig);
 
-        // Narrowing a char is how you get back from an int to a letter.
+        // A double that is too big for an int does not wrap around. It stops
+        // at the largest int.
+        final double tenBillion = 10_000_000_000.0;
+        System.out.println("(int) 10 billion = " + (int) tenBillion);
+
+        // Narrowing an int to a char is how you get from a number to a letter.
         final int letterCode = 66;
         System.out.println("(char) 66        = " + (char) letterCode);
     }

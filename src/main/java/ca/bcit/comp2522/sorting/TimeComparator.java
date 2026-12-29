@@ -6,7 +6,7 @@ import java.util.Comparator;
  * TimeComparator compares two SimpleTime objects.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class TimeComparator implements Comparator<SimpleTime> {
 
@@ -14,9 +14,8 @@ public class TimeComparator implements Comparator<SimpleTime> {
      * Compares the two SimpleTime arguments.
      * @param simpleTime1 a SimpleTime
      * @param simpleTime2 a SimpleTime
-     * @return an int where 0 means they are the same
-     *                      - means time1 < time2
-     *                      + means time1 > time2
+     * @return 0 if they are the same, a negative number if simpleTime1 is
+     *         earlier, and a positive number if simpleTime1 is later
      */
     @Override
     public int compare(final SimpleTime simpleTime1, final SimpleTime simpleTime2) {

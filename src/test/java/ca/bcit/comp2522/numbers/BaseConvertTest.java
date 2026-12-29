@@ -14,7 +14,7 @@ import org.junit.jupiter.api.Test;
  * with reading from the keyboard inside main.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class BaseConvertTest {
 

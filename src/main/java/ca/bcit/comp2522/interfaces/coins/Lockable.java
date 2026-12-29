@@ -4,7 +4,7 @@ package ca.bcit.comp2522.interfaces.coins;
  * Lockable is an object that can be locked.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public interface Lockable {
 

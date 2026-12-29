@@ -5,7 +5,7 @@ package ca.bcit.comp2522.banking;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Transactions {
 
@@ -24,7 +24,7 @@ public final class Transactions {
      */
     public static void main(final String[] args) {
         final Account accountOne = new Account("Grace Hopper", 72354, 102.56);
-        final Account accountTwo = new Account("Edsgar Dijkstra", 69713, 40.00);
+        final Account accountTwo = new Account("Edsger Dijkstra", 69713, 40.00);
         final Account accountThree = new Account("James Gosling", 93757, 759.32);
 
         final double hopperDeposit = 25.85;
@@ -38,11 +38,14 @@ public final class Transactions {
         System.out.println("Dijkstra balance after withdrawal: "
                 + accountTwo.withdraw(dijkstraWithdrawal, WITHDRAWAL_FEE));
 
-        double interestAccrued = accountOne.addInterest();
-        interestAccrued += accountTwo.addInterest();
-        interestAccrued += accountThree.addInterest();
+        // addInterest returns the NEW BALANCE, not the interest. To find the
+        // interest, we compare the balances before and after.
+        final double totalBefore = accountOne.getBalance()
+                + accountTwo.getBalance() + accountThree.getBalance();
+        final double totalAfter = accountOne.addInterest()
+                + accountTwo.addInterest() + accountThree.addInterest();
 
-        System.out.println(interestAccrued);
+        System.out.printf("Interest accrued: %.2f%n", totalAfter - totalBefore);
         System.out.println(accountOne);
         System.out.println(accountTwo);
         System.out.println(accountThree);

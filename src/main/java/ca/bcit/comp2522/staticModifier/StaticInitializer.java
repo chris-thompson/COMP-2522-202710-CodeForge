@@ -6,7 +6,7 @@ import java.time.LocalDate;
  * Demonstrates static initialization blocks.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class StaticInitializer {
 
@@ -29,9 +29,9 @@ public final class StaticInitializer {
     }
 
     /**
-     * Returns a value.
+     * Returns today's date.
      *
-     * @return an int
+     * @return today's date as a LocalDate
      */
     public LocalDate getCurrentDate() {
         System.out.println("Entering method getCurrentDate");

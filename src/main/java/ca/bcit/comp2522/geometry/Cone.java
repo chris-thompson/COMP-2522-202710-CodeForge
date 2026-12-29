@@ -4,7 +4,7 @@ package ca.bcit.comp2522.geometry;
  * Cone.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Cone {
     private static final double SQUARED = 2.0;
@@ -85,16 +85,14 @@ public final class Cone {
      */
     public double getSurfaceArea() {
         return Math.PI * Math.pow(radius, SQUARED)
-                + Math.PI * radius * Math.sqrt(Math.pow(radius, SQUARED)
-                + Math.pow(height, SQUARED));
+                + Math.PI * radius * getSlantHeight();
     }
 
     /**
      * Returns a description of this Cone.
      *
      * This implementation reports the values of the fields declared in
-     * Cone. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Cone.
      *
      * @return this Cone as a String
      */
@@ -112,9 +110,7 @@ public final class Cone {
      * Compares this Cone with another object for equality.
      *
      * This implementation compares the fields declared in Cone and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * that the two objects have exactly the same runtime class.
      *
      * @param object the object to compare with this Cone
      * @return true if object is equal to this Cone

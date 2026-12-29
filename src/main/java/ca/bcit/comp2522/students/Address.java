@@ -7,7 +7,7 @@ import java.util.Objects;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Address {
 
@@ -70,8 +70,7 @@ public final class Address {
      * Returns a description of this Address.
      *
      * This implementation reports the values of the fields declared in
-     * Address. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Address.
      *
      * @return this Address as a String
      */
@@ -96,7 +95,7 @@ public final class Address {
      * method forty lines long in an earlier version of this file.
      *
      * @param object the object to compare with this Address
-     * @return true if object is a Address with identical fields
+     * @return true if object is an Address with identical fields
      */
     @Override
     public boolean equals(final Object object) {

@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.abstractClasses;
  * DogDemo.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class DogDemo {
 
@@ -17,8 +17,9 @@ public final class DogDemo {
      * @param args command line arguments (unused)
      */
     public static void main(final String[] args) {
-        //Dog dog = new Dog("Spike");
-        //System.out.println(dog.getName() + " says " + dog.speak());
+        // These lines will not compile, because Dog is abstract:
+        //     Dog dog = new Dog("Spike");
+        //     System.out.println(dog.getName() + " says " + dog.speak());
 
         Dog lab = new Labrador("Parmenides", "Golden");
         System.out.println(lab.getName() + " says " + lab.speak());

@@ -4,13 +4,14 @@ package ca.bcit.comp2522.arrays;
  * Demonstrates an array of objects by filling a FilmLibrary.
  *
  * Watch what happens between the two printouts. Nothing in this file mentions
- * the size of the underlying array, and nothing has to: FilmLibrary grows
- * itself when it runs out of room. That is encapsulation doing its job. The
- * caller asks for what it wants and the class works out how to provide it.
+ * the size of the underlying array, and nothing has to: the array has room for
+ * five films, and FilmLibrary grows it when the sixth arrives. That is
+ * encapsulation doing its job. The caller asks for what it wants and the class
+ * works out how to provide it.
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class FilmLibraryDemo {
 

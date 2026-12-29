@@ -7,7 +7,7 @@ import java.util.Scanner;
  * Numbers.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Numbers {
 

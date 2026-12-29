@@ -9,7 +9,7 @@ import java.util.Map;
  * Counter.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Counter {
 
@@ -31,8 +31,8 @@ public final class Counter {
      */
     public static void main(final String[] args) {
         Counter counter = new Counter();
-        final int aVerylargeNumber = 1_000_000;
-        counter.roll(aVerylargeNumber);
+        final int aVeryLargeNumber = 1_000_000;
+        counter.roll(aVeryLargeNumber);
         System.out.println(counter);
     }
 

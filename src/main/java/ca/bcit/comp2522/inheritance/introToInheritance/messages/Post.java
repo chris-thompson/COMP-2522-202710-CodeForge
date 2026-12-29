@@ -7,8 +7,8 @@ import java.util.ArrayList;
  * stored and displayed. This class serves as a superclass for more specific
  * post types.
  *
- * @author BCIT Based on code by the authors of BlueJ
- * @version 2026
+ * @author BCIT, based on code by the authors of BlueJ
+ * @version 2027
  */
 public class Post {
     private final String username;
@@ -36,7 +36,7 @@ public class Post {
     }
 
     /**
-     * Record that a user has withdrawn his/her 'Like' vote.
+     * Record that a user has withdrawn their 'Like' vote.
      */
     public void unlike() {
         if (likes > 0) {
@@ -71,7 +71,7 @@ public class Post {
         System.out.print(timeString(timestamp));
 
         if (likes > 0) {
-            System.out.println("  -  " + likes + " people like this.");
+            System.out.println("  -  " + likes + " like(s)");
         } else {
             System.out.println();
         }

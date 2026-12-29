@@ -3,14 +3,13 @@ package ca.bcit.comp2522.maps.wordPlay;
 import java.util.HashMap;
 import java.util.Scanner;
 import java.util.Set;
-import java.util.StringTokenizer;
 import java.util.TreeSet;
 
 /**
  * WordTypeCount demonstrates how to use a Map and Scanner in an innovative way.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class WordTypeCount {
 
@@ -32,9 +31,10 @@ public final class WordTypeCount {
         System.out.println("Enter a string:");
         Scanner scanner = new Scanner(System.in);
         String input = scanner.nextLine();
-        StringTokenizer tokenizer = new StringTokenizer(input);
-        while (tokenizer.hasMoreTokens()) {
-            String word = tokenizer.nextToken().toLowerCase();
+        // A Scanner can also read from a String. It splits at the white space.
+        Scanner words = new Scanner(input);
+        while (words.hasNext()) {
+            String word = words.next().toLowerCase();
             if (map.containsKey(word)) {
                 int count = map.get(word);
                 map.put(word, count + 1);

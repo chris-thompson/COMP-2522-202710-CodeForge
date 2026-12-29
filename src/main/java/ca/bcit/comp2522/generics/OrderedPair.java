@@ -4,7 +4,7 @@ package ca.bcit.comp2522.generics;
  * OrderedPair.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  * @param <K> the type of the key
  * @param <V> the type of the value
  */
@@ -44,9 +44,7 @@ public final class OrderedPair<K, V> {
      * Compares this OrderedPair with another object for equality.
      *
      * This implementation compares the fields declared in OrderedPair and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * that the two objects have exactly the same runtime class.
      *
      * @param object the object to compare with this OrderedPair
      * @return true if object is equal to this OrderedPair

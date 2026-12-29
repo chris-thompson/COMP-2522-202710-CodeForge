@@ -17,7 +17,7 @@ package ca.bcit.comp2522.strings;
  * which is usually what you want.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class FormatTester {
 

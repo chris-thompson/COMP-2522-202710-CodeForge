@@ -6,11 +6,11 @@ package ca.bcit.comp2522.dataStructures.stack;
  * stack behaviours. Neat!
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class StackComposition {
 
-    private SimpleDoublyLinkedList stackList;
+    private final SimpleDoublyLinkedList stackList;
 
     /**
      * Constructs an object of type StackComposition.

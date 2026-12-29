@@ -12,7 +12,7 @@ package ca.bcit.comp2522.enums;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public enum Season {
 

@@ -19,7 +19,7 @@ import javafx.scene.paint.Color;
  * objects as HTML, and change nothing else? If yes, the line is right.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class TaskItemAdapter {
 

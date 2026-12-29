@@ -14,11 +14,11 @@ package ca.bcit.comp2522.exceptions;
  * way up the call stack until somebody handles it.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class MyCheckedException extends Exception {
 
-    /** Version marker for serialization; Exception is Serializable, so this is required. */
+    /** Version marker for serialization. Every exception is Serializable, so we declare one. */
     private static final long serialVersionUID = 1L;
 
     /**

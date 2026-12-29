@@ -6,7 +6,7 @@ package ca.bcit.comp2522.innerClasses;
  * the nested interface now and come back to main later.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Calculator {
 

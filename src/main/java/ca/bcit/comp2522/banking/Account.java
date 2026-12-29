@@ -8,7 +8,7 @@ import java.util.Objects;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Account {
 
@@ -24,8 +24,8 @@ public final class Account {
      * Constructs an account object by defining its owner, account number, and
      * initial balance.
      *
-     * @param owner identifier of account owner as a String
-     * @param account a long for the account number as a long
+     * @param owner the name of the account owner as a String
+     * @param account the account number as a long
      * @param initial a double representing the initial balance as a double
      */
     public Account(final String owner, final long account, final double initial) {
@@ -99,8 +99,7 @@ public final class Account {
      * Returns a description of this Account.
      *
      * This implementation reports the values of the fields declared in
-     * Account. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Account.
      *
      * @return this Account as a String
      */
@@ -119,9 +118,7 @@ public final class Account {
      * Compares this Account with another object for equality.
      *
      * This implementation compares the fields declared in Account and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * that the two objects have exactly the same runtime class.
      *
      * @param object the object to compare with this Account
      * @return true if object is equal to this Account

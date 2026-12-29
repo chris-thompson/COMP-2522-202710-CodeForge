@@ -5,7 +5,7 @@ package ca.bcit.comp2522.exceptions;
  * is not Java style (LBYL).  This is Pythonic (EAFP).
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class DontDoThis {
 

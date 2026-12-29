@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.orderOfInitialization;
  * BeetleDriver demonstrates what happens when we declare but don't initialize.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class BeetleDriver {
 

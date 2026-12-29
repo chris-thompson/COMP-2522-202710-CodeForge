@@ -4,7 +4,7 @@ package ca.bcit.comp2522.innerClasses;
  * This is an example of a local class. Hold on to your hat. This is very cool.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class LocalClassExample {
 

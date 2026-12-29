@@ -9,7 +9,7 @@ import java.util.TreeSet;
  * TreeSet, which is a type of SortedSet.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class SortedSetDemo {
 
@@ -42,6 +42,7 @@ public class SortedSetDemo {
         for (String value : set) {
             System.out.print(value + " ");
         }
+        System.out.println();
     }
 
     /**

@@ -7,7 +7,7 @@ import java.util.Collections;
  * Adds all Numbers or anything that extends Number.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class TotalNumbersWildcard {
 

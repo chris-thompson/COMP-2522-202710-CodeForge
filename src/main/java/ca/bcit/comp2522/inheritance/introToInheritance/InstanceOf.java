@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.introToInheritance;
  * Room.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class Room {
     /**
@@ -26,7 +26,7 @@ class Room {
  * Kitchen.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class Kitchen extends Room {
     /**
@@ -53,7 +53,7 @@ class Kitchen extends Room {
  * design by polymorphism.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class InstanceOf {
 
@@ -71,7 +71,7 @@ public final class InstanceOf {
         System.out.println("#2");
         Room myKitchen = new Kitchen();
 
-        System.out.println("#1");
+        System.out.println("#3");
         Kitchen anotherKitchen = new Kitchen();
 
         System.out.println(anotherKitchen instanceof Room);

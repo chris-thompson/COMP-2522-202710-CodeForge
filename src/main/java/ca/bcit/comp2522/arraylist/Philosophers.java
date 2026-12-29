@@ -3,10 +3,10 @@ package ca.bcit.comp2522.arraylist;
 import java.util.ArrayList;
 
 /**
- * Demonstrates the use of a ArrayList object.
+ * Demonstrates the use of an ArrayList object.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Philosophers {
 

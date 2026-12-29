@@ -4,7 +4,7 @@ package ca.bcit.comp2522.maps.emailinfo;
  * EmailInfoDemo.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class EmailInfoDemo {
 
@@ -12,7 +12,7 @@ public final class EmailInfoDemo {
     }
 
     /**
-     * SomeMain methods drives the test.
+     * Drives the program.
      *
      * @param args unused
      */
@@ -29,6 +29,9 @@ public final class EmailInfoDemo {
         myAddressBook.listAll();
         System.out.println("Invoking listSorted1");
         myAddressBook.listSorted1();
+        System.out.println("Invoking listSorted2");
+        myAddressBook.listSorted2();
+
         System.out.println("Invoking getAddress");
         System.out.println(myAddressBook.getAddress("Fryderyk"));
         System.out.println("Invoking findFriends");

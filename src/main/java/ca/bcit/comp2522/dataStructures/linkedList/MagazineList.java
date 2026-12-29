@@ -4,7 +4,7 @@ package ca.bcit.comp2522.dataStructures.linkedList;
  * Represents a collection of magazines.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class MagazineList {
 
@@ -64,7 +64,7 @@ public class MagazineList {
      * because MagazineList encloses it.
      *
      * @author BCIT
-     * @version 2026
+     * @version 2027
      */
     private static class MagazineNode {
 

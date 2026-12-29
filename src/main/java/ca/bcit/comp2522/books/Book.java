@@ -4,7 +4,7 @@ package ca.bcit.comp2522.books;
  * Represents a book.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Book {
 
@@ -19,7 +19,7 @@ public final class Book {
     public static final String DEFAULT_TITLE = "The Book";
 
     /**
-     * Default number of page.
+     * Default number of pages.
      */
     public static final int MINIMUM_PAGES = 0;
 
@@ -102,9 +102,7 @@ public final class Book {
      * Compares this Book with another object for equality.
      *
      * This implementation compares the fields declared in Book and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * that the two objects have exactly the same runtime class.
      *
      * @param object the object to compare with this Book
      * @return true if object is equal to this Book

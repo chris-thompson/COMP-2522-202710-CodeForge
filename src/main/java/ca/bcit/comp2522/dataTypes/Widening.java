@@ -18,7 +18,9 @@ package ca.bcit.comp2522.dataTypes;
  *
  * PROMOTION is widening that happens automatically inside an expression when
  * the operands have different types. The narrower operand is widened to match
- * the wider one, and the result has the wider type.
+ * the wider one, and the result has the wider type. A byte, a short or a char
+ * is always promoted to int first, even when both operands have the same type,
+ * so the sum of two bytes is an int.
  *
  * The single most common surprise in this course lives here: if BOTH operands
  * of / are int, Java uses integer division and throws the remainder away, and
@@ -26,7 +28,7 @@ package ca.bcit.comp2522.dataTypes;
  * of the story.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Widening {
 
@@ -42,7 +44,7 @@ public final class Widening {
 
         final byte smallValue = 127;
 
-        // No cast needed in either direction along the widening chain.
+        // Neither step needs a cast, because both go up the widening chain.
         final int widerType = smallValue;
         final double widerStill = widerType;
         System.out.println("byte " + smallValue + " -> int " + widerType

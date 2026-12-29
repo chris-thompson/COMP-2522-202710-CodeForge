@@ -5,7 +5,7 @@ package ca.bcit.comp2522.inheritance.introToInheritance.firm;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Executive extends Employee {
 
@@ -18,7 +18,7 @@ public class Executive extends Employee {
     }
 
     /**
-     * Constructors a new Executive object with the specified information.
+     * Constructs a new Executive object with the specified information.
      *
      * @param eName       employee name a string
      * @param eAddress    employee address a string
@@ -53,13 +53,16 @@ public class Executive extends Employee {
 
     /**
      * Computes and returns the pay for an executive, which is the regular
-     * employee payment plus a one-time bonus.
+     * employee payment plus a one-time bonus. The bonus is paid once, so it goes
+     * back to zero.
      *
      * @return amount paid, including whatever bonus is due, as a double
      */
     @Override
     public double pay() {
-        return super.pay() + bonus;
+        final double payment = super.pay() + bonus;
+        bonus = 0;
+        return payment;
     }
 
     /**

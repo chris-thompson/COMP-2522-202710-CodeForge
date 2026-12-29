@@ -27,7 +27,7 @@ package ca.bcit.comp2522.javafx;
  * TaskItemAdapter, which is allowed to know about both sides.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class TaskItem {
 

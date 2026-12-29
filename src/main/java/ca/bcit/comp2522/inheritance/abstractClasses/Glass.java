@@ -39,7 +39,7 @@ class CraftBeer extends Beer {
  * What's happening here? Trace it before you run it.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Glass {
 

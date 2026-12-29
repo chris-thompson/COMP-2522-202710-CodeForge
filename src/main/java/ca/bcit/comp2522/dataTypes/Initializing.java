@@ -5,7 +5,7 @@ package ca.bcit.comp2522.dataTypes;
  * Local variables must be initialized!
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Initializing {
 

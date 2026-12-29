@@ -4,11 +4,11 @@ class Doodad {
 }
 
 /**
- * Uninitialized final data members must be initialized in
- * the constructor. The compiler will complain if you don't.
+ * A final instance variable that has no value in its declaration must get one
+ * in every constructor. The compiler will complain if you don't.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class UninitializedFinal {
 
@@ -84,6 +84,8 @@ public class UninitializedFinal {
         if (getSomeOtherAttribute() != that.getSomeOtherAttribute()) {
             return false;
         }
+        // Doodad does not override equals, so this compares identities. Each
+        // UninitializedFinal makes its own Doodad, so two of them are never equal.
         return getDoodad().equals(that.getDoodad());
     }
 

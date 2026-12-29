@@ -19,7 +19,7 @@ import java.util.Scanner;
  * asking to be written.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class BaseConvert {
 
@@ -40,8 +40,8 @@ public final class BaseConvert {
      *
      * Preconditions: number must not be negative, and base must be between
      * MIN_BASE and MAX_BASE inclusive. Exceptions are a Week 08 topic, so this
-     * method does not throw; a base outside the range is clamped to DECIMAL
-     * and a negative number is treated as zero.
+     * method does not throw. A negative number is treated as zero, and a base
+     * outside the range is replaced with DECIMAL.
      *
      * @param number the value to convert, in base 10
      * @param base   the base to convert it into
@@ -49,12 +49,11 @@ public final class BaseConvert {
      */
     public static String toBase(final int number, final int base) {
 
-        if (base < MIN_BASE || base > MAX_BASE) {
-            return String.valueOf(number);
-        }
-
         if (number <= 0) {
             return "0";
+        }
+        if (base < MIN_BASE || base > MAX_BASE) {
+            return String.valueOf(number);
         }
 
         final StringBuilder digits = new StringBuilder();

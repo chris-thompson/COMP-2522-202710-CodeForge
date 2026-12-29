@@ -13,14 +13,14 @@ import java.util.NoSuchElementException;
  * What do you see in the iterator that is similar? What is different?
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class SimpleDataStructure {
     private static final int SIZE = 15;
     private final int[] arrayOfInts = new int[SIZE];
 
     /**
-     * Creates an object of type DataStructure. Note it is a simple
+     * Creates an object of type SimpleDataStructure. Note it is a simple
      * array of sequential integers.
      */
     public SimpleDataStructure() {
@@ -67,7 +67,7 @@ public class SimpleDataStructure {
          */
         @Override
         public boolean hasNext() {
-            // Check if the current element is the last in the array
+            // Is there still an element at nextIndex?
             return (nextIndex <= SIZE - 1);
         }
 

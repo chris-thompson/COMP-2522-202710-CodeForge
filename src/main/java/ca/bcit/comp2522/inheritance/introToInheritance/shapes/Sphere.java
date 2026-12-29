@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.introToInheritance.shapes;
  * Sphere.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Sphere extends Shape {
 
@@ -49,8 +49,7 @@ public final class Sphere extends Shape {
      * Returns a description of this Sphere.
      *
      * This implementation reports the values of the fields declared in
-     * Sphere. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Sphere.
      *
      * @return this Sphere as a String
      */
@@ -69,9 +68,7 @@ public final class Sphere extends Shape {
      * Compares this Sphere with another object for equality.
      *
      * This implementation compares the fields declared in Sphere and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * that the two objects have exactly the same runtime class.
      *
      * @param object the object to compare with this Sphere
      * @return true if object is equal to this Sphere

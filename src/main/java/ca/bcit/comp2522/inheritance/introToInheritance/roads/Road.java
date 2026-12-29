@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.introToInheritance.roads;
  * Road.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Road {
 
@@ -118,8 +118,6 @@ public class Road {
         sb = new StringBuilder("Road{");
         sb.append("name='").append(getName()).append('\'');
         sb.append(", direction=").append(getDirection());
-        sb.append(", ");
-        sb.append(super.toString());
         sb.append('}');
         return sb.toString();
     }

@@ -3,7 +3,7 @@ package ca.bcit.comp2522.innerClasses;
 /**
  * Selector permits us to visit elements in a Sequence.
  */
-interface   Selector {
+interface Selector {
     boolean end();
     Object  current();
     void    next();
@@ -13,7 +13,7 @@ interface   Selector {
  * Sequence stores an ordered collection of elements.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Sequence {
 
@@ -48,7 +48,7 @@ public class Sequence {
          */
         @Override
         public boolean end() {
-            return index == items.length;
+            return index == next;
         }
 
         /**
@@ -65,14 +65,14 @@ public class Sequence {
          */
         @Override
         public void next() {
-            if (index < items.length) {
+            if (index < next) {
                 index++;
             }
         }
     }
 
     /**
-     * Returns  new SequenceSelector for iterating over this Sequence.
+     * Returns a new SequenceSelector for iterating over this Sequence.
      * @return selector a SequenceSelector
      */
     Selector selector() {

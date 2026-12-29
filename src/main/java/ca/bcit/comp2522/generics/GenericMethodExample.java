@@ -4,7 +4,7 @@ package ca.bcit.comp2522.generics;
  * Demonstrate how to create and use a static generic method.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class GenericMethodExample {
 
@@ -80,7 +80,7 @@ public final class GenericMethodExample {
 
         // This does not compile, and the error message is the lesson. All
         // three arguments must be the SAME T, and T must be Comparable to
-        // itself. An int and a String have no common Comparable type.
+        // itself. No single type fits both an int and a String.
         //     maximum(3, "hello", 7);
     }
 }

@@ -4,7 +4,7 @@ package ca.bcit.comp2522.innerClasses;
  * A ChickenEgg contains an integer and a Yolk. Gobble, gobble.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class ChickenEgg {
 

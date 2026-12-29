@@ -4,7 +4,6 @@ import java.io.File;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.nio.file.Paths;
 import java.util.Scanner;
 
 /**
@@ -13,7 +12,7 @@ import java.util.Scanner;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class URLDissector {
 
@@ -30,8 +29,8 @@ public final class URLDissector {
         final Scanner fileScan =
                 new Scanner(new File("urls.inp"));
 
-        // An approach to reads and process each line of a file
-        while (fileScan.hasNext()) {
+        // One approach: read and process each line of a file
+        while (fileScan.hasNextLine()) {
 
             String url = fileScan.nextLine();
             System.out.println("URL: " + url);
@@ -43,14 +42,15 @@ public final class URLDissector {
             while (urlScan.hasNext()) {
                 System.out.println("   " + urlScan.next());
             }
+            urlScan.close();
             System.out.println();
         }
 
         fileScan.close();
 
-        // Another approach to reads and process each line of a file
-        Path alternateFileScan = Paths.get("urls.inp");
-        String contents = Files.readString(alternateFileScan);
+        // Another approach: read the whole file into one String
+        Path path = Path.of("urls.inp");
+        String contents = Files.readString(path);
         System.out.println(contents);
 
     }

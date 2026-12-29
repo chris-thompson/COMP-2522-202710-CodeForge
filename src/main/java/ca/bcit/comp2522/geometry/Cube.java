@@ -4,7 +4,7 @@ package ca.bcit.comp2522.geometry;
  * Cube.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Cube {
     private double edgeLength;
@@ -144,8 +144,7 @@ public final class Cube {
      * Returns a description of this Cube.
      *
      * This implementation reports the values of the fields declared in
-     * Cube. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Cube.
      *
      * @return this Cube as a String
      */
@@ -165,9 +164,7 @@ public final class Cube {
      * Compares this Cube with another object for equality.
      *
      * This implementation compares the fields declared in Cube and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * that the two objects have exactly the same runtime class.
      *
      * @param object the object to compare with this Cube
      * @return true if object is equal to this Cube

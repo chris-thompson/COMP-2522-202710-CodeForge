@@ -5,7 +5,7 @@ package ca.bcit.comp2522.students;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class StudentBody {
 
@@ -19,7 +19,7 @@ public final class StudentBody {
      */
     public static void main(final String[] args) {
         final Address school =
-                new Address("555 Seymour.", "Vancouver", "BC", "V6B 3H6");
+                new Address("555 Seymour Street", "Vancouver", "BC", "V6B 3H6");
 
         final Address johnHome =
                 new Address("21 Jump Street", "Langley", "BC", "V3A 6K6");

@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.orderOfInitialization;
  * Insect.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class Insect {
     /**
@@ -27,7 +27,7 @@ class Insect {
     }
 
     /**
-     * Protected instance variables need Javadocs.
+     * A static variable. All the Insects share it.
      *
      * Checkstyle reports "Static variable definition in wrong order" here.
      * That is deliberate and it is the whole lesson: this static variable sits
@@ -52,7 +52,7 @@ class Insect {
  * 3. Subclass instance variables and then constructor
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Beetle extends Insect {
     private final int k = staticPrinter("Beetle.k initialized");

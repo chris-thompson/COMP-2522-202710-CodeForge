@@ -7,7 +7,7 @@ import java.util.Arrays;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class UsingArrays {
 
@@ -87,9 +87,10 @@ public class UsingArrays {
     }
 
     /**
-     * Searches for the specified integer.
+     * Searches for the specified integer. binarySearch works only on an array
+     * that is already sorted, as intArray is.
      * @param value the integer to find
-     * @return the index, or -1 if not found
+     * @return the index, or a negative number if not found (not always -1)
      */
     public int searchForInt(final int value) {
         return Arrays.binarySearch(intArray, value);
@@ -101,16 +102,16 @@ public class UsingArrays {
     public void printEquality() {
         boolean b = Arrays.equals(intArray, intArrayCopy);
         if (b) {
-            System.out.printf("intArray %s intArrayCopy\n", "==");
+            System.out.printf("intArray %s intArrayCopy\n", "equals");
         } else {
-            System.out.printf("intArray %s intArrayCopy\n", "!=");
+            System.out.printf("intArray %s intArrayCopy\n", "does not equal");
         }
 
         b = Arrays.equals(intArray, filledIntArray);
         if (b) {
-            System.out.printf("intArray %s filledIntArray\n", "==");
+            System.out.printf("intArray %s filledIntArray\n", "equals");
         } else {
-            System.out.printf("intArray %s filledIntArray\n", "!=");
+            System.out.printf("intArray %s filledIntArray\n", "does not equal");
         }
     }
 }

@@ -14,11 +14,11 @@ import org.junit.jupiter.api.Test;
  * the important word is DOCUMENTED: because the behaviour is written down, it
  * is part of the contract, so it is tested here rather than left to chance.
  *
- * This is the pattern your Labs 00 to 06 use, and Lab 07 is where the same
- * class gets retrofitted to throw instead.
+ * This is the pattern your labs use before Lab 07. In Lab 07 you will change a
+ * class that clamps, ColourRGB, so that it throws instead.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class SimpleTimeTest {
 

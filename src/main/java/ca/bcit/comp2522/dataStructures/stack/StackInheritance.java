@@ -6,7 +6,7 @@ package ca.bcit.comp2522.dataStructures.stack;
  * can insertAtBack on a "stack". That is why we favour composition.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class StackInheritance extends SimpleDoublyLinkedList {
 

@@ -5,7 +5,7 @@ package ca.bcit.comp2522.exceptions;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class ExceptionPropagation {
 
@@ -53,8 +53,9 @@ public class ExceptionPropagation {
         System.out.println("Level 3 beginning.");
 
         // The division below throws. Everything after it in this method, and
-        // everything after the call in level2 and level1, is skipped: the
-        // exception propagates up the call stack looking for a catch block.
+        // everything after the call in level2, is skipped: the exception
+        // propagates up the call stack looking for a catch block. It finds one
+        // in level1, which then carries on as usual.
         System.out.println("10 / 0 = " + numerator / denominator);
         System.out.println("Level 3 ending.");
     }

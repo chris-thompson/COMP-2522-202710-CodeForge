@@ -23,7 +23,7 @@ import org.junit.jupiter.api.Test;
  * into the model, test the model, and keep the untestable part thin.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class TaskItemTest {
 

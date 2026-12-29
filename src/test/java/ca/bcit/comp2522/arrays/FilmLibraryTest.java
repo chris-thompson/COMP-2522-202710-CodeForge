@@ -1,6 +1,7 @@
 package ca.bcit.comp2522.arrays;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -15,7 +16,7 @@ import org.junit.jupiter.api.Test;
  * happens at all — which is exactly the point.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class FilmLibraryTest {
 
@@ -52,6 +53,26 @@ class FilmLibraryTest {
     void addingByFieldsAccumulatesTheTotalCost() {
         library.addFilm("Dune", "Denis Villeneuve", 2021, COST, true);
         assertEquals(COST, library.getTotalCost());
+    }
+
+    @Test
+    void addingAFilmObjectAccumulatesTheTotalCost() {
+        library.addFilm(sampleFilm(1));
+        assertEquals(COST, library.getTotalCost());
+    }
+
+    @Test
+    void librariesThatHoldTheSameFilmsAreEqual() {
+        library.addFilm(sampleFilm(1));
+        final FilmLibrary other = new FilmLibrary();
+        other.addFilm(sampleFilm(1));
+        assertEquals(library, other);
+    }
+
+    @Test
+    void toStringDoesNotShowTheEmptyPlacesInTheArray() {
+        library.addFilm(sampleFilm(1));
+        assertFalse(library.toString().contains("null"));
     }
 
     @Test

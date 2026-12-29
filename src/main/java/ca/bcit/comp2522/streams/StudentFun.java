@@ -9,7 +9,7 @@ import java.util.Random;
 import java.util.stream.Collectors;
 
 /**
- * Eight ways to ask a collection a question, using streams.
+ * Eight ways to ask a collection a question: one loop and seven streams.
  *
  * A stream is not a collection. A collection holds elements; a stream describes
  * a computation over elements. You build a pipeline in three parts:
@@ -28,7 +28,7 @@ import java.util.stream.Collectors;
  * that stream is finished; call .stream() again to start a new one.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class StudentFun {
 
@@ -191,9 +191,8 @@ public final class StudentFun {
      */
     private static Collection<Student> inventStudents() {
 
-        // One Random, reused. Creating a new Random inside a loop is a common
-        // and expensive mistake, and on a fast machine it can even hand you
-        // the same "random" number several times in a row.
+        // One Random, reused. Creating a new Random inside a loop is slower
+        // and gains nothing.
         final Random random = new Random();
         final Collection<Student> students = new ArrayList<>();
 
@@ -204,11 +203,12 @@ public final class StudentFun {
                 name.append((char) (FIRST_LETTER + random.nextInt(ALPHABET_SIZE)));
             }
 
-            final int year = MIN_YEAR + random.nextInt(MAX_YEAR - MIN_YEAR);
+            final int year = MIN_YEAR + random.nextInt(MAX_YEAR - MIN_YEAR + 1);
             final LocalDate birthday = LocalDate.of(year, 1, 1);
 
             final Student student =
-                    new Student(name.toString(), birthday, null);
+                    new Student(name.toString(), birthday,
+                            name.toString().toLowerCase() + "@example.com");
 
             if (random.nextBoolean()) {
                 student.setStanding(Student.Standing.GRADUATE);

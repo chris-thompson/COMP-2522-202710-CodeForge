@@ -4,7 +4,7 @@ package ca.bcit.comp2522.innerClasses;
  * This class demonstrates how to correctly use ".this".
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class DotThis {
 

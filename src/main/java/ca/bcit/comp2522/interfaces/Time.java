@@ -4,7 +4,7 @@ package ca.bcit.comp2522.interfaces;
  * Time manages a moment in time: hours, minutes, and seconds.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Time implements Comparable<Time> {
 
@@ -12,6 +12,11 @@ public final class Time implements Comparable<Time> {
      * The number of minutes in an hour.
      */
     public static final int MINUTES_PER_HOUR = 60;
+
+    /**
+     * The number of seconds in a minute.
+     */
+    public static final int SECONDS_PER_MINUTE = 60;
 
     private int hour;
     private int minute;
@@ -93,7 +98,7 @@ public final class Time implements Comparable<Time> {
      * @param seconds an int
      */
     public void setSecond(final int seconds) {
-        if (seconds >= 0 && seconds < MINUTES_PER_HOUR) {
+        if (seconds >= 0 && seconds < SECONDS_PER_MINUTE) {
             second = seconds;
         } else {
             second = 0;
@@ -129,9 +134,7 @@ public final class Time implements Comparable<Time> {
      * Compares this Time with another object for equality.
      *
      * This implementation compares the fields declared in Time and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * that the two objects have exactly the same runtime class.
      *
      * @param object the object to compare with this Time
      * @return true if object is equal to this Time
@@ -181,8 +184,7 @@ public final class Time implements Comparable<Time> {
      * Returns a description of this Time.
      *
      * This implementation reports the values of the fields declared in
-     * Time. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Time.
      *
      * @return this Time as a String
      */

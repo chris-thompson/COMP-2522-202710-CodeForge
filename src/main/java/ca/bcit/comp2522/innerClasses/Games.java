@@ -106,7 +106,7 @@ final class Chess implements Game {
  * Shows us how to use abstract factories. This is a very cool design pattern.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Games {
 

@@ -5,7 +5,7 @@ package ca.bcit.comp2522.dataStructures.tree;
  * do we have to change anything inside this class or inside the Tree class?
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class TreeNode {
 
@@ -97,7 +97,7 @@ class TreeNode {
  * Tree demonstrates traversals.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Tree {
     private TreeNode root;
@@ -110,9 +110,10 @@ public class Tree {
     }
 
     /**
-     * Inserts the argument into the Tree.
+     * Inserts the argument into the Tree. A value that is already in the Tree
+     * is ignored.
      *
-     * @param insertValue an object
+     * @param insertValue an int
      */
     public void insertNode(final int insertValue) {
         if (root == null) {

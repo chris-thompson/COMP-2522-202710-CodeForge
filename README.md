@@ -129,7 +129,8 @@ what I am asking you for from Lab 02 onward:
 
 - one logical assertion per test method;
 - every test named for the partition or boundary it covers;
-- all branches covered;
+- all branches covered (this suite does not get there yet: run `courseCheck`,
+  open the JaCoCo report, find a branch with no test, and write the test);
 - **no negative tests** — only arguments that satisfy the preconditions;
 - but every **documented** exception covered, because a promise in the Javadoc
   is part of the contract. `arrays/MatrixTest` is the example.

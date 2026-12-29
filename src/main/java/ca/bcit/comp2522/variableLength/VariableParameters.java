@@ -5,7 +5,7 @@ package ca.bcit.comp2522.variableLength;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class VariableParameters {
 
@@ -14,7 +14,7 @@ public final class VariableParameters {
 
     /**
      * Creates two Family objects using a constructor that accepts
-     * a variable number of String objects as passByValue.
+     * a variable number of String objects as arguments.
      *
      * @param args command line arguments (unused)
      */

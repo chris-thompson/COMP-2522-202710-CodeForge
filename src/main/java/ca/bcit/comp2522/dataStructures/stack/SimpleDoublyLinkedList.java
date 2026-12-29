@@ -4,7 +4,7 @@ package ca.bcit.comp2522.dataStructures.stack;
  * SimpleDoublyLinkedList.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class SimpleDoublyLinkedList {
 
@@ -133,7 +133,7 @@ public class SimpleDoublyLinkedList {
      * carry a hidden reference to one.
      *
      * @author BCIT
-     * @version 2026
+     * @version 2027
      */
     static class SimpleNode {
 

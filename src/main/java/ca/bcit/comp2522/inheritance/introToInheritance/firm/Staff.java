@@ -12,7 +12,7 @@ import java.util.Scanner;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Staff {
 
@@ -22,48 +22,48 @@ public class Staff {
 
     /**
      * Constructs the list of staff members, read from a file. The file
-     * staff.txt must has one line per staff member. The first word in each line
+     * staff.txt must have one line per staff member. The first word in each line
      * is the class name of the staff member. The instance variables to initialize
-     * follow on the same line. Tokens must be separated by whitespace.
+     * follow on the same line. Fields must be separated by tabs.
      */
     public Staff() {
 
         staffList = new ArrayList<>();
 
-        final Scanner scan;
-        try {
-            scan = new Scanner(new File("staff.txt"));
+        // The try-with-resources statement closes the Scanner for us.
+        try (Scanner scan = new Scanner(new File("staff.txt"))) {
+            // A field may contain spaces, so only tabs and line ends separate
+            // the fields. Windows ends a line with \r\n.
+            scan.useDelimiter("[\t\r\n]+");
+
+            while (scan.hasNext()) {
+
+                final String className = scan.next();
+                final StaffMember nextStaff = instantiate(className);
+
+                if (nextStaff == null) {
+                    return;
+                }
+
+                // The instance initializes itself from the file.
+                nextStaff.readInstanceData(scan);
+                staffList.add(nextStaff);
+
+                // Why do you think I dislike these next two if-statements? A
+                // polymorphic call asks the object what to do and lets it answer.
+                // These two ask what TYPE the object is and then decide on its
+                // behalf, which puts knowledge of every subclass in this one
+                // method. Add another kind of staff member and this file has to
+                // change, which is exactly what inheritance was supposed to stop.
+                if (nextStaff instanceof Executive) {
+                    ((Executive) nextStaff).awardBonus(EXECUTIVE_BONUS);
+                }
+                if (nextStaff instanceof Hourly) {
+                    ((Hourly) nextStaff).addHours(HOURLY_HOURS);
+                }
+            }
         } catch (FileNotFoundException ex) {
             System.out.println("could not find staff.txt");
-            return;
-        }
-        scan.useDelimiter("[\t\n]");
-
-        while (scan.hasNext()) {
-
-            final String className = scan.next();
-            final StaffMember nextStaff = instantiate(className);
-
-            if (nextStaff == null) {
-                return;
-            }
-
-            // The instance initializes itself from the file.
-            nextStaff.readInstanceData(scan);
-            staffList.add(nextStaff);
-
-            // Why do you think I dislike these next two if-statements? A
-            // polymorphic call asks the object what to do and lets it answer.
-            // These two ask what TYPE the object is and then decide on its
-            // behalf, which puts knowledge of every subclass in this one
-            // method. Add a third kind of staff member and this file has to
-            // change, which is exactly what inheritance was supposed to stop.
-            if (nextStaff instanceof Executive) {
-                ((Executive) nextStaff).awardBonus(EXECUTIVE_BONUS);
-            }
-            if (nextStaff instanceof Hourly) {
-                ((Hourly) nextStaff).addHours(HOURLY_HOURS);
-            }
         }
     }
 
@@ -73,7 +73,7 @@ public class Staff {
      * Reflection is how a program inspects and creates types whose names it
      * only learns at run time. It is what lets staff.txt decide which classes
      * this program instantiates. You will not need it in this course; it is
-     * here because it is the only way this file can do what it does.
+     * here because staff.txt names the classes to create.
      *
      * The five things that can go wrong each get their own message, which is
      * the reason this lives in its own method: five catch blocks inside the

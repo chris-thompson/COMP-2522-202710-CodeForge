@@ -20,7 +20,7 @@ import java.util.NoSuchElementException;
  * Iterable and your own class gets that syntax for free.
  *
  * Iterable demands exactly one method, iterator(), which returns an Iterator.
- * Iterator demands two, hasNext() and next(), and offers a third, remove().
+ * Iterator demands two, hasNext() and next(), and offers others, such as remove().
  *
  * Notice where the Iterator lives: TrackIterator is a private inner class. It
  * is private because nothing outside needs to name the type, and it is inner
@@ -29,7 +29,7 @@ import java.util.NoSuchElementException;
  * Week 10 teaches nested classes and iterators together.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Playlist implements Iterable<Track> {
 
@@ -39,7 +39,7 @@ public final class Playlist implements Iterable<Track> {
      * Counts how many times this Playlist has been structurally changed.
      *
      * An Iterator records this number when it is created and checks it on
-     * every call. If they stop matching, the collection was modified while a
+     * every call to next. If they stop matching, the collection was modified while a
      * traversal was in progress and the Iterator gives up immediately rather
      * than returning nonsense. That is what "fail-fast" means. The real
      * ArrayList does exactly this, in a field called modCount, the name on

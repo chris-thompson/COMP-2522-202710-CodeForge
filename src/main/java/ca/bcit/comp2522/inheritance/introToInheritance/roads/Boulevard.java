@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.introToInheritance.roads;
  * Boulevard is a road that incorporates a green space median.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Boulevard extends Road {
 

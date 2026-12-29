@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.introToInheritance.roads;
  * Highway is a fast road that may have an HOV lane.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Highway extends Road {
 
@@ -27,7 +27,7 @@ public class Highway extends Road {
      *
      * @return true if the highway has an HOV lane, else false
      */
-    public boolean hashHovLane() {
+    public boolean hasHovLane() {
         return hasHovLane;
     }
 
@@ -59,7 +59,7 @@ public class Highway extends Road {
 
         Highway highway = (Highway) object;
 
-        return hashHovLane() == highway.hashHovLane();
+        return hasHovLane() == highway.hasHovLane();
     }
 
     /**
@@ -75,7 +75,7 @@ public class Highway extends Road {
     public int hashCode() {
         int result = super.hashCode();
         final int usefulPrime = 31;
-        if (hashHovLane()) {
+        if (hasHovLane()) {
             result = usefulPrime * result + 1;
         } else {
             result = usefulPrime * result;
@@ -97,7 +97,7 @@ public class Highway extends Road {
     public String toString() {
         final StringBuilder sb;
         sb = new StringBuilder("Highway{");
-        sb.append("hasHOVlane=").append(hashHovLane());
+        sb.append("hasHovLane=").append(hasHovLane());
         sb.append(", ");
         sb.append(super.toString());
         sb.append('}');

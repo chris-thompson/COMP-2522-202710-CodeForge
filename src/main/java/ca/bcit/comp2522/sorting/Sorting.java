@@ -4,7 +4,7 @@ package ca.bcit.comp2522.sorting;
  * Demonstrates the selection sort and insertion sort algorithms.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Sorting {
 
@@ -12,7 +12,7 @@ public final class Sorting {
     }
 
     /**
-     * Sorts the specified collection of objects using the selection sort algorithm.
+     * Sorts the specified array of objects using the selection sort algorithm.
      *
      * @param <T>  Type placeholder for comparable type
      * @param list Array to be sorted
@@ -37,7 +37,7 @@ public final class Sorting {
     }
 
     /**
-     * Sorts the specified collection of objects using the insertion sort algorithm.
+     * Sorts the specified array of objects using the insertion sort algorithm.
      *
      * @param <T>  Type placeholder for comparable type
      * @param list Array to be sorted

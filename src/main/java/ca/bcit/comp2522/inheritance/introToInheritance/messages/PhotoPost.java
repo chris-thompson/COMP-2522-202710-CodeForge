@@ -5,8 +5,12 @@ package ca.bcit.comp2522.inheritance.introToInheritance.messages;
  * The main part of the post consists of a photo and a caption.
  * Other data, such as author and time, are also stored.
  *
- * @author BCIT Based on code by the authors of BlueJ
- * @version 2026
+ * PhotoPost does not override display, so it uses the version that it inherits
+ * from Post, and that version knows nothing about photos. MessagePost does
+ * override it. What would you add here to print the caption?
+ *
+ * @author BCIT, based on code by the authors of BlueJ
+ * @version 2027
  */
 public class PhotoPost extends Post {
     private final String filename;

@@ -6,7 +6,7 @@ import java.util.Random;
  * Die represents a six-sided die.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Die {
 
@@ -71,9 +71,7 @@ public final class Die {
      * Compares this Die with another object for equality.
      *
      * This implementation compares the fields declared in Die and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * that the two objects have exactly the same runtime class.
      *
      * @param object the object to compare with this Die
      * @return true if object is equal to this Die

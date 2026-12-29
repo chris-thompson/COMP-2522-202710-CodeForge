@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.abstractClasses;
  * Labrador, a specialized version of Dog.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Labrador extends Dog {
 
@@ -39,7 +39,7 @@ public class Labrador extends Dog {
     /**
      * Speaks.
      *
-     * @return woof!
+     * @return bow wow!
      */
     @Override
     public String speak() {
@@ -86,7 +86,7 @@ public class Labrador extends Dog {
     }
 
     /**
-     * Returns a hashCode for this instance of the Dog class.
+     * Returns a hashCode for this instance of the Labrador class.
      *
      * @return hashCode as an int.
      */

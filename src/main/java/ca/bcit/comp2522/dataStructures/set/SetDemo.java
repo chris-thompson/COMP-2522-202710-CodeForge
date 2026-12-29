@@ -10,7 +10,7 @@ import java.util.Set;
  * SetDemo.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class SetDemo {
     private static final String[] COLOURS =
@@ -22,16 +22,16 @@ public class SetDemo {
      */
     public SetDemo() {
         List<String> list = Arrays.asList(COLOURS);
-        System.out.printf("ArrayList: %s%n", list);
+        System.out.printf("List: %s%n", list);
         printNonDuplicates(list);
     }
 
     /*
-     * Prints non-duplicates in the provided collection of String.
+     * Prints each value in the provided collection once.
      */
     private void printNonDuplicates(final Collection<String> collection) {
         Set<String> set = new HashSet<>(collection);
-        System.out.println("\nNon-duplicates are: ");
+        System.out.println("\nEach colour once: ");
         for (String value : set) {
             System.out.printf("%s ", value);
         }

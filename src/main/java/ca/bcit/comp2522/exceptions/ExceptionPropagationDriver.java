@@ -5,7 +5,7 @@ package ca.bcit.comp2522.exceptions;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class ExceptionPropagationDriver {
 
@@ -13,7 +13,7 @@ public final class ExceptionPropagationDriver {
     }
 
     /**
-     * Creates a new ExceptionScope object and invokes the level1() method in
+     * Creates a new ExceptionPropagation object and invokes the level1() method in
      * it. This demonstrates exception propagation.
      *
      * @param args command line arguments (unused)

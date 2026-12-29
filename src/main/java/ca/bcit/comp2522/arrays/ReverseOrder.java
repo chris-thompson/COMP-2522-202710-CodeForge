@@ -7,7 +7,7 @@ import java.util.Scanner;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class ReverseOrder {
     /**
@@ -31,7 +31,7 @@ public final class ReverseOrder {
 
         final Scanner scan = new Scanner(System.in);
         for (int index = 0; index < numbers.length; index++) {
-            System.out.print("Enter a floating point number for index " + (index + 1) + ": ");
+            System.out.print("Enter a floating point number for index " + index + ": ");
             numbers[index] = scan.nextDouble();
         }
 

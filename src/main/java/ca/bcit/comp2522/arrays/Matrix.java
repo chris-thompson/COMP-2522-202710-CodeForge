@@ -6,7 +6,7 @@ import java.util.Arrays;
  * Matrix.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Matrix {
 
@@ -19,7 +19,8 @@ public final class Matrix {
      * @param columns an int
      */
     public Matrix(final int rows, final int columns) {
-        matrix = new int[rows][columns]; }
+        matrix = new int[rows][columns];
+    }
 
     /**
      * Returns the number of rows in this Matrix.
@@ -110,9 +111,7 @@ public final class Matrix {
      * Compares this Matrix with another object for equality.
      *
      * This implementation compares the fields declared in Matrix and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * that the two objects have exactly the same runtime class.
      *
      * @param object the object to compare with this Matrix
      * @return true if object is equal to this Matrix

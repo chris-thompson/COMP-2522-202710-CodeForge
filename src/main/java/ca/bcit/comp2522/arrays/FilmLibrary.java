@@ -9,20 +9,20 @@ import java.util.Arrays;
  * The interesting part of this class is increaseSize. An array in Java has a
  * fixed length: once you have made one you cannot make it bigger. So when the
  * library fills up, this class allocates a second, larger array, copies
- * everything across, and forgets the first one. That is exactly what ArrayList
- * does for you behind the scenes, and doing it once by hand is the best way to
+ * everything across, and forgets the first one. That is what ArrayList does
+ * for you behind the scenes, and doing it once by hand is the best way to
  * understand what you are getting when you stop doing it by hand.
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class FilmLibrary {
 
     /**
-     * Default collection size.
+     * Default collection size. It is small, so that the demo has to grow it.
      */
-    public static final int DEFAULT_SIZE = 100;
+    public static final int DEFAULT_SIZE = 5;
 
     private Film[] collection;
     private int count;
@@ -53,12 +53,7 @@ public final class FilmLibrary {
                         final int year,
                         final double cost,
                         final boolean ultraHd) {
-        if (count == collection.length) {
-            increaseSize();
-        }
-        collection[count] = new Film(title, director, year, cost, ultraHd);
-        totalCost += cost;
-        count++;
+        addFilm(new Film(title, director, year, cost, ultraHd));
     }
 
     /**
@@ -71,11 +66,12 @@ public final class FilmLibrary {
             increaseSize();
         }
         collection[count] = film;
+        totalCost += film.getCost();
         count++;
     }
 
     /**
-     * Returns the number of DVDs in this collection.
+     * Returns the number of Films in this collection.
      *
      * @return count as an int
      */
@@ -84,7 +80,7 @@ public final class FilmLibrary {
     }
 
     /**
-     * Returns the total cost of the DVDs in this collection.
+     * Returns the total cost of the Films in this collection.
      *
      * @return totalCost as a double
      */
@@ -102,12 +98,20 @@ public final class FilmLibrary {
         collection = temp;
     }
 
+    /*
+     * Returns the films without the empty places at the end of the array. The
+     * capacity of the array is a private detail, so it is not printed and two
+     * libraries that hold the same films are equal whatever their capacity.
+     */
+    private Film[] filmsOnly() {
+        return Arrays.copyOf(collection, count);
+    }
+
     /**
      * Returns a description of this FilmLibrary.
      *
      * This implementation reports the values of the fields declared in
-     * FilmLibrary. A subclass that adds fields of its own should override this
-     * method and include them.
+     * FilmLibrary.
      *
      * @return this FilmLibrary as a String
      */
@@ -115,11 +119,7 @@ public final class FilmLibrary {
     public String toString() {
         final StringBuilder sb;
         sb = new StringBuilder("FilmLibrary{");
-        if (collection == null) {
-            sb.append("collection=").append("null");
-        } else {
-            sb.append("collection=").append(Arrays.asList(collection));
-        }
+        sb.append("collection=").append(Arrays.asList(filmsOnly()));
         sb.append(", count=").append(getCount());
         final NumberFormat fmt = NumberFormat.getCurrencyInstance();
         sb.append(", totalCost=").append(fmt.format(getTotalCost()));
@@ -131,9 +131,7 @@ public final class FilmLibrary {
      * Compares this FilmLibrary with another object for equality.
      *
      * This implementation compares the fields declared in FilmLibrary and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * that the two objects have exactly the same runtime class.
      *
      * @param object the object to compare with this FilmLibrary
      * @return true if object is equal to this FilmLibrary
@@ -158,7 +156,7 @@ public final class FilmLibrary {
         if (Double.compare(getTotalCost(), that.getTotalCost()) != 0) {
             return false;
         }
-        return Arrays.equals(collection, that.collection);
+        return Arrays.equals(filmsOnly(), that.filmsOnly());
     }
 
     /**
@@ -174,7 +172,7 @@ public final class FilmLibrary {
     public int hashCode() {
         int result;
         long temp;
-        result = Arrays.hashCode(collection);
+        result = Arrays.hashCode(filmsOnly());
         final int usefulPrime = 31;
         result = usefulPrime * result + getCount();
         temp = Double.doubleToLongBits(getTotalCost());

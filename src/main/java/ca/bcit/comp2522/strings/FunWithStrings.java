@@ -6,7 +6,7 @@ import java.util.Scanner;
  * FunWithStrings.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class FunWithStrings {
 
@@ -42,10 +42,16 @@ public final class FunWithStrings {
         String formattedOutput = userInput.trim();
         formattedOutput = formattedOutput.toLowerCase();
         final int length = formattedOutput.length();
-        final String firstLetter = formattedOutput.substring(0, 1).toUpperCase();
-        final String finalLetter = formattedOutput.substring(length - 1, length).toUpperCase();
-        formattedOutput = formattedOutput.substring(1, length - 1);
-        System.out.println(firstLetter + formattedOutput + finalLetter);
+        // The code below needs a first letter and a last letter, so a title
+        // that is shorter than two characters is only put in upper case.
+        if (length < 2) {
+            System.out.println(formattedOutput.toUpperCase());
+        } else {
+            final String firstLetter = formattedOutput.substring(0, 1).toUpperCase();
+            final String finalLetter = formattedOutput.substring(length - 1, length).toUpperCase();
+            formattedOutput = formattedOutput.substring(1, length - 1);
+            System.out.println(firstLetter + formattedOutput + finalLetter);
+        }
 
     }
 

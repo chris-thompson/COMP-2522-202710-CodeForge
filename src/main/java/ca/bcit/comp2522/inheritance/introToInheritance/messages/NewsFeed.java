@@ -8,14 +8,15 @@ import java.util.ArrayList;
  * The point of this package is the Post hierarchy, not the feed. A Post is the
  * general case; MessagePost and PhotoPost are two specific kinds of Post. This
  * class holds an ArrayList of Post and calls display() on each one without
- * knowing or caring which kind it has. That is polymorphism, and it is why
+ * knowing or caring which kind it has. MessagePost overrides display(), so Java
+ * runs its version for a MessagePost. That is polymorphism, and it is why
  * adding a third kind of post later requires no change to this file at all.
  *
  * Display of the posts is currently simulated by printing the details to the
  * terminal.
  *
- * @author BCIT Based on code by the authors of BlueJ
- * @version 2026
+ * @author BCIT, based on code by the authors of BlueJ
+ * @version 2027
  */
 public class NewsFeed {
 

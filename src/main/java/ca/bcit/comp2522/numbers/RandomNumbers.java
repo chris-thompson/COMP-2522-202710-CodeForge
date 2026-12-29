@@ -9,7 +9,7 @@ import java.util.Random;
  * produced by an arithmetic formula from a starting value called the seed, and
  * the same seed always produces the same sequence. That is a feature, not a
  * flaw: it is what makes a program that uses randomness testable. Random()
- * with no argument seeds itself from the system clock, so you get a different
+ * with no argument chooses a new seed each time, so you get a different
  * sequence each run; new Random(42) would give you the same one every time.
  *
  * Note the shape of every call below. nextInt(n) returns a value from 0 up to
@@ -19,7 +19,7 @@ import java.util.Random;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class RandomNumbers {
 
@@ -46,9 +46,8 @@ public final class RandomNumbers {
     public static void main(final String[] args) {
 
         // One generator, created once and reused. Creating a new Random for
-        // every number is slower and, on a fast machine, can hand you the same
-        // value repeatedly because two generators seeded in the same
-        // millisecond produce the same sequence.
+        // every number is slower and gains nothing: one generator can produce
+        // as many numbers as you need.
         final Random generator = new Random();
 
         // With no bound at all you get the full range of int, positive or

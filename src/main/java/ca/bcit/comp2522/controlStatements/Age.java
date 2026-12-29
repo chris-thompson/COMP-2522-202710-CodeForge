@@ -7,12 +7,12 @@ import java.util.Scanner;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Age {
 
     /**
-     * Age of majority.  Person is minor if age < AGE_OF_MAJORITY
+     * Age of majority.  A person is a minor if age &lt; AGE_OF_MAJORITY.
      */
     public static final int AGE_OF_MAJORITY = 19;
 

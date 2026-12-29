@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.abstractClasses;
  * Yorkshire, a specialized version of Dog.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Yorkshire extends Dog {
 
@@ -25,7 +25,7 @@ public class Yorkshire extends Dog {
     /**
      * Returns true if this Yorkshire is a ratter, else false.
      *
-     * @return color as a String
+     * @return true if a ratter, else false
      */
     public boolean isRatter() {
         return ratter;
@@ -34,7 +34,7 @@ public class Yorkshire extends Dog {
     /**
      * Speaks.
      *
-     * @return woof!
+     * @return yapyapyap!
      */
     @Override
     public String speak() {
@@ -104,7 +104,7 @@ public class Yorkshire extends Dog {
     public String toString() {
         final StringBuilder sb;
         sb = new StringBuilder("Yorkshire{");
-        sb.append("ratter=").append(isRatter()).append('\'');
+        sb.append("ratter=").append(isRatter());
         sb.append(", ");
         sb.append(super.toString());
         sb.append('}');

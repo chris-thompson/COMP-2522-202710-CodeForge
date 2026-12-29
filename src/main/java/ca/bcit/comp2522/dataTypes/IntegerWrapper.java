@@ -7,7 +7,7 @@ import java.util.Scanner;
  * in the Integer wrapper class.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class IntegerWrapper {
 

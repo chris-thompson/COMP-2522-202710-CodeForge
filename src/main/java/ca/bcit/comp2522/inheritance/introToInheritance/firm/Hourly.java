@@ -5,7 +5,7 @@ package ca.bcit.comp2522.inheritance.introToInheritance.firm;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class Hourly extends Employee {
 
@@ -128,7 +128,6 @@ public class Hourly extends Employee {
         sb.append("hoursWorked=").append(getHoursWorked());
         sb.append(", ");
         sb.append(super.toString());
-        sb.append('}');
         sb.append('}');
         return sb.toString();
     }

@@ -10,7 +10,7 @@ import java.io.ObjectOutputStream;
  * Demonstrate simple serialization.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Serialization {
 

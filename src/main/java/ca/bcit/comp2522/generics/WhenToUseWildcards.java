@@ -3,12 +3,11 @@ package ca.bcit.comp2522.generics;
 /**
  * Wildcards are useful when you want to allow for flexibility in the types that can be used with
  * generics. In this example, the displayBox method accepts a Box of any type
- * using the wildcard &lt;?&gt;. This allows the method to work with Box
- * instances of any type, providing more flexibility compared
- * to using bounds.
+ * using the wildcard &lt;?&gt;. The method never needs a name for that type, so
+ * a wildcard is simpler here than a type parameter.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class WhenToUseWildcards {
 

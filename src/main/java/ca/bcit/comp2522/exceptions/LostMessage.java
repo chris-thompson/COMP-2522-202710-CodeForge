@@ -4,7 +4,7 @@ package ca.bcit.comp2522.exceptions;
  * A very important Exception. A Checked Exception.
  */
 class VeryImportantException extends Exception {
-    /** Version marker for serialization; Exception is Serializable, so this is required. */
+    /** Version marker for serialization. Every exception is Serializable, so we declare one. */
     private static final long serialVersionUID = 1L;
 
     /**
@@ -21,7 +21,7 @@ class VeryImportantException extends Exception {
  * A trivial Exception.  A Checked Exception.
  */
 class TrivialException extends Exception {
-    /** Version marker for serialization; Exception is Serializable, so this is required. */
+    /** Version marker for serialization. Every exception is Serializable, so we declare one. */
     private static final long serialVersionUID = 1L;
 
     /**
@@ -38,7 +38,7 @@ class TrivialException extends Exception {
  * Demonstrates a lost exception.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class LostMessage {
 

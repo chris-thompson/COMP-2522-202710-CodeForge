@@ -4,7 +4,7 @@ package ca.bcit.comp2522.inheritance.introToInheritance.shapes;
  * Cylinder.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Cylinder extends Shape {
 
@@ -65,8 +65,7 @@ public final class Cylinder extends Shape {
      * Returns a description of this Cylinder.
      *
      * This implementation reports the values of the fields declared in
-     * Cylinder. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Cylinder.
      *
      * @return this Cylinder as a String
      */
@@ -86,9 +85,7 @@ public final class Cylinder extends Shape {
      * Compares this Cylinder with another object for equality.
      *
      * This implementation compares the fields declared in Cylinder and requires
-     * that the two objects have exactly the same runtime class. A subclass
-     * that adds fields of its own must override both this method and
-     * hashCode, and must override them together.
+     * that the two objects have exactly the same runtime class.
      *
      * @param object the object to compare with this Cylinder
      * @return true if object is equal to this Cylinder

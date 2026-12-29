@@ -7,10 +7,10 @@ package ca.bcit.comp2522.exceptions;
  * There's nothing "inside" it except the string we pass to the constructor.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public class MyFirstRuntimeException extends RuntimeException {
-    /** Version marker for serialization; Exception is Serializable, so this is required. */
+    /** Version marker for serialization. Every exception is Serializable, so we declare one. */
     private static final long serialVersionUID = 1L;
 
     /**

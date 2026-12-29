@@ -7,7 +7,7 @@ import java.util.Scanner;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class ProductCodes {
     /**
@@ -21,12 +21,12 @@ public final class ProductCodes {
     public static final int ZONE_INDEX = 9;
 
     /**
-     * The district begins at this index of the the product code.
+     * The district begins at this index of the product code.
      */
     public static final int DISTRICT_BEG = 3;
 
     /**
-     * The district ends at this index of the the product code.
+     * The district ends just before this index of the product code.
      */
     public static final int DISTRICT_END = 7;
 

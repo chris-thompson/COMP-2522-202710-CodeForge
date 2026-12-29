@@ -11,11 +11,11 @@ import java.util.List;
  *
  * You already know the for-each loop, and for reading a collection it is the
  * right tool. But try to remove an element inside a for-each loop and the
- * program throws ConcurrentModificationException at run time. The for-each
- * loop is quietly using an Iterator underneath, and that Iterator notices that
- * the collection changed behind its back and refuses to continue. This is
- * called fail-fast behaviour: the collection would rather stop immediately
- * than carry on and give you silently wrong answers.
+ * program almost always throws ConcurrentModificationException at run time.
+ * The for-each loop is quietly using an Iterator underneath, and that Iterator
+ * notices that the collection changed behind its back and refuses to continue.
+ * This is called fail-fast behaviour: the collection would rather stop
+ * immediately than carry on and give you silently wrong answers.
  *
  * The fix is to stop hiding the Iterator and use it directly, because an
  * Iterator has a remove method and removing through it keeps the Iterator and
@@ -23,7 +23,7 @@ import java.util.List;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class IteratorDemo {
 
@@ -67,8 +67,8 @@ public final class IteratorDemo {
 
         // In Week 12 you will meet a one-line version of this whole method:
         //     collection.removeIf(unwanted::contains);
-        // It does exactly what the loop above does, and it is implemented with
-        // an Iterator internally, for exactly the reason described here.
+        // It gives the same result as the loop above, and it is safe because
+        // the collection itself does the removing.
     }
 
     /**

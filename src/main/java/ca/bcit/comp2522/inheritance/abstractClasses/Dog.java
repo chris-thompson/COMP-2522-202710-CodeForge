@@ -9,7 +9,7 @@ package ca.bcit.comp2522.inheritance.abstractClasses;
  * the variable.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public abstract class Dog {
 
@@ -58,7 +58,7 @@ public abstract class Dog {
     public abstract double averageBreedWeightKG();
 
     /**
-     * Dogs are equal if their names are equal.
+     * Dogs are equal if they are the same breed and their names are equal.
      *
      * @param other Object
      * @return true if the same else false

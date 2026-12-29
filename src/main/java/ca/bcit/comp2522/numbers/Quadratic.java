@@ -11,7 +11,7 @@ import static java.lang.Math.sqrt;
  *
  * @author Lewis and Loftus 9e
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Quadratic {
 
@@ -39,7 +39,8 @@ public final class Quadratic {
         final int c = scan.nextInt();
 
         // Uses the quadratic formula to compute the roots.
-        // Assumes a positive discriminant.
+        // Assumes that a is not zero and that the discriminant is not negative.
+        // Otherwise a root is NaN or infinite, and there is no exception.
         final int discFactor = 4;
         final double discriminant = pow(b, 2) - (discFactor * a * c);
         final double root1 = (-b + sqrt(discriminant)) / (2 * a);

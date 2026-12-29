@@ -23,7 +23,7 @@ import org.junit.jupiter.api.Test;
  * assertThrows is capturing a value rather than making a second claim.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 class MatrixTest {
 

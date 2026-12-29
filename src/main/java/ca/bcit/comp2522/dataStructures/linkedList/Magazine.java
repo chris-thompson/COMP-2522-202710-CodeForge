@@ -4,7 +4,7 @@ package ca.bcit.comp2522.dataStructures.linkedList;
  * Represents a single magazine.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Magazine {
 
@@ -23,8 +23,7 @@ public final class Magazine {
      * Returns a description of this Magazine.
      *
      * This implementation reports the values of the fields declared in
-     * Magazine. A subclass that adds fields of its own should override this
-     * method and include them.
+     * Magazine.
      *
      * @return this Magazine as a String
      */

@@ -7,7 +7,7 @@ import java.util.Map;
  * MapTester.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class MapTester {
 
@@ -21,7 +21,8 @@ public final class MapTester {
     }
 
     /**
-     * Counts and reports the number of each letter in a specified sentence.
+     * Counts and reports how many times each character appears in a sentence.
+     * Spaces and punctuation count too, and upper case differs from lower case.
      *
      * @param sentence A string
      */

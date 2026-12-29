@@ -1,9 +1,9 @@
 package ca.bcit.comp2522.dataTypes;
 
 /**
- * Demonstrates overflow and underflow.
+ * Demonstrates integer overflow, off the top of the range and off the bottom.
  *
- * A primitive type has a fixed width. When a value will not fit, Java does
+ * An integer type has a fixed width. When a value will not fit, Java does
  * not warn you and does not throw: it wraps around to the other end of the
  * range. Adding one to the largest int gives you the smallest int. Nothing
  * is printed in red. The program simply carries on being wrong.
@@ -13,7 +13,7 @@ package ca.bcit.comp2522.dataTypes;
  * this file is expected and deliberate.
  *
  * @author BCIT
- * @version 2026
+ * @version 2027
  */
 public final class Overflow {
 
@@ -49,7 +49,8 @@ public final class Overflow {
         long veryBig = someValue;
         System.out.println(veryBig);
 
-        // aByte = veryBig;
+        // This line will not compile, because a long may not fit in a byte:
+        //     aByte = veryBig;
         aByte = (byte) veryBig;
         System.out.println(aByte);
 
