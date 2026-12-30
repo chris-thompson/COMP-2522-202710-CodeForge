@@ -11,17 +11,16 @@ import javafx.stage.Stage;
 /**
  * Shows a list of TaskItems on screen, through the adapter.
  *
- * Read the three classes in order — TaskItem, then TaskItemAdapter, then this
- * one — and notice the direction the knowledge flows in:
+ * Read the three classes in order 1) TaskItem 2) TaskItemAdapter 3)this
+ * one, and notice the direction in which the knowledge flows:
  *
  *     TaskItem          knows about nothing
  *     TaskItemAdapter   knows about TaskItem and about JavaFX
  *     TaskBoardApp      knows about all three
  *
  * Dependencies point one way only, from the changeable outside towards the
- * stable middle. Nothing ever points back into the model. That shape has a
- * name, which you will meet formally in Week 11 as the dependency inversion
- * principle, and it is worth recognising by sight long before then.
+ * stable middle. Nothing ever points back into the model. We call this
+ * dependency inversion, and we will examine it formally at the end of the term.
  *
  * @author BCIT
  * @version 2027

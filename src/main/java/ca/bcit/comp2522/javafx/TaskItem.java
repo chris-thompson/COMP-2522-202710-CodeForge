@@ -3,28 +3,24 @@ package ca.bcit.comp2522.javafx;
 /**
  * One item on a to-do list. A pure model class.
  *
- * Look at the imports at the top of this file. There are none. This class does
- * not know that JavaFX exists, and that is the single most important design
- * decision in this package.
+ * Look at the imports at the top of this file. There are none! This class does
+ * not know that JavaFX exists, and that is the most important design choice
+ * I made in this example.
  *
  * The rule your labs enforce from Lab 02 onward is: NO JavaFX TYPES IN MODEL
- * CLASSES. The reasons are worth stating plainly, because the rule looks like
- * bureaucracy until you have been bitten by breaking it.
+ * CLASSES:
  *
  *   1. You can test this class. A JUnit test can create a TaskItem, call its
  *      methods and check the answers, with no window, no display and no
  *      JavaFX runtime. Try to unit-test a class that builds a Label and you
- *      must start the whole JavaFX toolkit first.
+ *      must start the whole JavaFX toolkit first. Yuck.
  *
  *   2. You can change the interface without touching the model. Swap JavaFX
  *      for a web page, a console menu or a phone app and this file does not
- *      change by one character.
+ *      change, not a single character!
  *
- *   3. You can reason about it. The state of a TaskItem is three fields. The
- *      state of a JavaFX node is three fields plus everything Node inherits.
- *
- * The conversion from model to screen has to happen somewhere. It happens in
- * TaskItemAdapter, which is allowed to know about both sides.
+ * The conversion from model to screen happens in TaskItemAdapter, which is
+ * allowed to know about both sides.
  *
  * @author BCIT
  * @version 2027

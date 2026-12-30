@@ -9,30 +9,25 @@ import javafx.stage.Stage;
 /**
  * The smallest JavaFX program that puts a window on the screen.
  *
- * This is the class your lab starters hand you already written, with the note
- * "this class is provided; you will understand it in Week 6; do not modify it".
- * This file is where the explanation lives. You are not expected to be able to
- * write it yet. You are expected to be able to read it by Week 6.
- *
  * Three things here are Week 6 material:
  *
  *   extends Application
  *       Application is a class that JavaFX provides. Writing "extends" means
- *       HelloJavaFX IS-A Application and inherits everything it can do. That
- *       is inheritance, and it is the whole of Week 6.
+ *       HelloJavaFX IS-A Application and inherits everything it can do. This
+ *       is inheritance which we will begin to examine in week 06.
  *
  *   start(Stage), marked with the Override annotation
  *       Application already has a start method; it just does not know what
  *       your program wants to draw. Overriding it means "when JavaFX calls
  *       start, run my version instead of the inherited one". The Override
- *       annotation is you asking the compiler to check that you really are
+ *       annotation forces the compiler to check that you really are
  *       overriding something and have not, say, misspelled the name.
  *
  *   launch(args)
  *       An inherited static method that starts the JavaFX runtime, creates the
  *       window, and then calls your start method on a special thread. Note
  *       that YOU never call start yourself. You hand control to the framework
- *       and it calls back into your code. That inversion is why a GUI program
+ *       and it calls back into your code. This inversion is why a GUI program
  *       is shaped so differently from the console programs you have written.
  *
  * The vocabulary is borrowed from the theatre. A Stage is the window. A Scene

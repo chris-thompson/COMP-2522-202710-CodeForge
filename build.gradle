@@ -55,6 +55,18 @@ tasks.register('runSample', JavaExec) {
 }
 
 /* ----------------------------------------------------------------------------
+   Let the green arrow in IntelliJ open a JavaFX window. The arrow starts a
+   program with a Gradle task of its own, and that task needs the JavaFX
+   module path too. The JavaFX plugin already sets it for run.
+   ---------------------------------------------------------------------------- */
+tasks.withType(JavaExec).matching { it.name != 'run' }.configureEach {
+    doFirst {
+        jvmArgs '--module-path', classpath.filter { it.name.startsWith('javafx') }.asPath,
+                '--add-modules', 'javafx.controls'
+    }
+}
+
+/* ----------------------------------------------------------------------------
    Use this specific Java version for compiling and running our project,
    regardless of which Java version(s) our operating system is currently using.
    ---------------------------------------------------------------------------- */
