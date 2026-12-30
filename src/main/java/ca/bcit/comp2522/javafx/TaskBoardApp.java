@@ -11,7 +11,7 @@ import javafx.stage.Stage;
 /**
  * Shows a list of TaskItems on screen, through the adapter.
  *
- * Read the three classes in order 1) TaskItem 2) TaskItemAdapter 3)this
+ * Read the three classes in order 1) TaskItem 2) TaskItemAdapter 3) this
  * one, and notice the direction in which the knowledge flows:
  *
  *     TaskItem          knows about nothing

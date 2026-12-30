@@ -16,7 +16,7 @@ import javafx.scene.paint.Color;
  *
  * A useful test of whether you have drawn the line in the right place: could
  * you delete this file, write a completely different one that renders TaskItem
- * objects as HTML, and change nothing else? If yes, the line is right.
+ * objects as HTML, and change nothing else? If yes, the line is right!
  *
  * @author BCIT
  * @version 2027
