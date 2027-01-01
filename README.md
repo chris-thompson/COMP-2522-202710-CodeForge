@@ -46,7 +46,7 @@ There is no single main point of entry. Most of the files are independent and co
 | Run the test suite (command line) | `./gradlew test` |
 | Check the whole repository (command line) | `./gradlew courseCheck` |
 
-On Windows use `gradlew.bat` instead of `./gradlew`.
+On Windows use `.\gradlew.bat` instead of `./gradlew`.
 
 `courseCheck` runs the tests plus Checkstyle, PMD, SpotBugs and JaCoCo over
 every sample and leaves reports in `build/reports/`. They are there so you can see what a clean report looks like before you
